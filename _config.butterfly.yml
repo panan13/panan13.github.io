@@ -1,0 +1,280 @@
+# =============================================================================
+# ZenForge Lab · Butterfly 5.7.3 Flagship Theme Config
+# Combines macOS Frosted Glassmorphism + Dynamic Motion + 100% Local Speed
+# =============================================================================
+
+# Navigation Bar
+nav:
+  logo: /img/favicon.png
+  display_title: true
+  fixed: true
+
+menu:
+  首页: / || fas fa-house
+  文章||fas fa-layer-group:
+    归档: /archives/ || fas fa-box-archive
+    分类: /categories/ || fas fa-folder-tree
+    标签: /tags/ || fas fa-tags
+  作品展: /projects/ || fas fa-microchip
+  友链: /link/ || fas fa-link
+  关于: /about/ || fas fa-user-astronaut
+
+# Code Blocks (macOS Traffic-Light Window Style)
+code_blocks:
+  theme: darker
+  macStyle: true
+  height_limit: 380
+  word_wrap: false
+  copy: true
+  language: true
+  shrink: false
+  fullpage: true
+
+# Social Links
+social:
+  fab fa-github: https://github.com/panan13 || GitHub 主页 || '#38bdf8'
+  fas fa-microchip: /projects/ || 实验室作品展 || '#a855f7'
+  fas fa-rss: /atom.xml || RSS 订阅 || '#f59e0b'
+
+# Brand & Media
+favicon: /img/favicon.png
+avatar:
+  img: /img/avatar.webp
+  effect: false
+
+disable_top_img: false
+default_top_img: /img/hero-open.webp
+index_img: /img/hero-open.webp
+archive_img: /img/hero-open.webp
+tag_img: /img/hero-open.webp
+category_img: /img/hero-open.webp
+
+# Index Post Cover Layout
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+  position: both
+  default_cover:
+    - /img/cover-zenforge-os.webp
+    - /img/cover-3dic-eda.webp
+    - /img/cover-ai-station.webp
+    - /img/cover-fluid-gpu.webp
+    - /img/cover-bench.webp
+    - /img/cover-apps.webp
+    - /img/cover-settings.webp
+
+# Hero Subtitle (enhanced with live custom typing engine in zenforge-fx.js)
+subtitle:
+  enable: true
+  effect: false
+  sub:
+    - "禅意锻造 · 3D-IC 开源 EDA · ZenForge OS 1.0 · Linux 内核与 AI 系统"
+
+# Index Layout & Post Cards
+index_layout: 1
+index_post_content:
+  method: 2
+  length: 180
+
+# Post Meta & Copyright
+post_meta:
+  page:
+    date_type: created
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+  post:
+    position: left
+    date_type: both
+    date_format: date
+    categories: true
+    comments: false
+    label: true
+
+post_copyright:
+  enable: true
+  decode: true
+  author_href: https://github.com/panan13
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+post_pagination: 2
+related_post:
+  enable: true
+  limit: 4
+  date_type: created
+
+# Table of Contents
+toc:
+  post: true
+  page: false
+  number: false
+  expand: false
+  style_simple: false
+  scroll_percent: true
+
+# Sidebar (Aside)
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  display:
+    archive: true
+    tag: true
+    category: true
+  card_author:
+    enable: true
+    description: "Yaojie Qiu · 3D-IC EDA / ZenForge OS / Rust & C++23 / AI 工程探索者"
+    button:
+      enable: true
+      icon: fab fa-github
+      text: Follow @panan13
+      link: https://github.com/panan13
+  card_announcement:
+    enable: true
+    content: >-
+      <div class="zf-announce-box">
+        <div class="zf-status-dot"><span></span>ZenForge OS 1.0 · 在线运行中</div>
+        <p>欢迎来到 <b>ZenForge Lab</b>！本站收录 52 篇技术沉淀，涵盖 <b>3D-IC EDA</b>、<b>LFS 内核定制</b>、<b>FPGA/Verilog</b> 与 <b>AI 工作站</b>。</p>
+        <div class="zf-kbd-hint">快捷键：<kbd>Ctrl</kbd>+<kbd>K</kbd> 站内搜索 · <b>右键</b> 呼出快捷菜单</div>
+      </div>
+  card_recent_post:
+    enable: true
+    limit: 5
+    sort: date
+    sort_order:
+  card_categories:
+    enable: true
+    limit: 8
+    expand: true
+    sort_order:
+  card_tags:
+    enable: true
+    limit: 36
+    color: true
+    orderby: count
+    order: -1
+    sort_order:
+  card_archives:
+    enable: true
+    type: monthly
+    format: YYYY年MM月
+    order: -1
+    limit: 6
+    sort_order:
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+    sort_order:
+
+# Footer
+footer:
+  owner:
+    enable: true
+    since: 2024
+    custom_text: panan13 · ZenForge Lab
+  custom_text: "Built natively on ZenForge OS 1.0 (Ryzen 9 9950X · RTX 5070) · Powered by Hexo & Butterfly"
+  copyright: true
+
+# Dark Mode & Rightside Toolbar
+display_mode: dark
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: false
+
+rightside_scroll_percent: true
+rightside_config_animation: true
+
+# Disable external Busuanzi spinner so local & China visits never spin endlessly
+busuanzi:
+  site_uv: false
+  site_pv: false
+  page_pv: false
+
+# Wordcount & Runtime
+wordcount:
+  enable: true
+  post_wordcount: true
+  min2read: true
+  total_wordcount: true
+
+runtimeshow:
+  enable: true
+  publish_date: 8/12/2024 00:00:00
+
+# Local Search (100% Instant Offline + Online)
+search:
+  use: local_search
+  placeholder: "搜索文章、3D-IC、Linux、Rust、FPGA... (Ctrl+K)"
+  local_search:
+    preload: true
+    top_n_per_article: 2
+    unescape: false
+    pagination:
+      enable: false
+      hitsPerPage: 8
+
+# Math (KaTeX CSS + local auto-render in zenforge-fx.js)
+math:
+  use: katex
+  per_page: false
+  hide_scrollbar: false
+  katex:
+    copy_tex: false
+
+# Mermaid Diagrams (handled cleanly via local vendor/mermaid/mermaid.min.js + zenforge-fx.js)
+mermaid:
+  enable: false
+
+# PJAX Seamless SPA Transitions
+pjax:
+  enable: true
+  exclude: []
+
+# Performance: Native Lazy Loading & Zero-Delay FCP
+lazyload:
+  enable: true
+  field: post
+  native: true
+
+preloader:
+  enable: false
+
+# Theme Palette Tokens
+theme_color:
+  enable: true
+  main: "#38bdf8"
+  paginator: "#38bdf8"
+  button_hover: "#a855f7"
+  text_selection: "#38bdf8"
+  link_color: "#7dd3fc"
+  hr_color: "#38bdf8"
+  toc_percentage_color: "#38bdf8"
+
+# Custom Dynamic Glassmorphism & Motion Injection
+inject:
+  head:
+    - <link rel="stylesheet" href="/vendor/katex/katex.min.css">
+    - <link rel="stylesheet" href="/css/zenforge-glass.css">
+  bottom:
+    - <script src="/vendor/katex/katex.min.js"></script>
+    - <script src="/vendor/katex/contrib/auto-render.min.js"></script>
+    - <script src="/vendor/mermaid/mermaid.min.js"></script>
+    - <script src="/js/zenforge-fx.js"></script>
+
+# 100% Local-First Assets (Zero Slow External CDNs!)
+CDN:
+  internal_provider: local
+  third_party_provider: local
+  version: false
+  option:
+    fontawesome: /vendor/fontawesome/css/all.min.css
+    katex: /vendor/katex/katex.min.css
+    mermaid: /vendor/mermaid/mermaid.min.js
+    pjax: /vendor/pjax/pjax.min.js

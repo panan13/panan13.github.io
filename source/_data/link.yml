@@ -1,0 +1,19 @@
+- class_name: 开源生态与核心工具
+  class_desc: 驱动 ZenForge Lab 科研与系统工程的开源基石
+  link_list:
+    - name: GitHub · panan13
+      link: https://github.com/panan13
+      avatar: /img/avatar.webp
+      descr: Yaojie Qiu 的 GitHub 主页 — 3D-IC EDA / Linux From Scratch / 嵌入式与 AI
+    - name: OpenROAD Project
+      link: https://theopenroadproject.org/
+      avatar: /img/cover-3dic-eda.webp
+      descr: 开源 RTL-to-GDSII 芯片自动化物理设计工具链
+    - name: Linux From Scratch
+      link: https://www.linuxfromscratch.org/
+      avatar: /img/cover-zenforge-os.webp
+      descr: 从零编译定制专属 Linux 操作系统的经典工程指南
+    - name: Hexo & Butterfly
+      link: https://butterfly.js.org/
+      avatar: /img/cover-apps.webp
+      descr: 极速静态博客框架与高度可定制的现代卡片主题

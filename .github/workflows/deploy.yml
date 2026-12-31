@@ -1,0 +1,61 @@
+name: Deploy ZenForge Blog to GitHub Pages
+
+on:
+  push:
+    branches:
+      - source
+      - blog-src
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Source
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install Dependencies & Vendor Assets
+        run: |
+          npm ci || npm install
+          mkdir -p source/vendor/fontawesome source/vendor/katex source/vendor/mermaid source/vendor/pjax
+          cp -r node_modules/@fortawesome/fontawesome-free/css source/vendor/fontawesome/
+          cp -r node_modules/@fortawesome/fontawesome-free/webfonts source/vendor/fontawesome/
+          cp -r node_modules/katex/dist/* source/vendor/katex/
+          cp node_modules/mermaid/dist/mermaid.min.js source/vendor/mermaid/
+          cp node_modules/pjax/pjax.min.js source/vendor/pjax/
+
+      - name: Generate Static Site
+        run: npx hexo clean && npx hexo generate
+
+      - name: Upload Pages Artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
