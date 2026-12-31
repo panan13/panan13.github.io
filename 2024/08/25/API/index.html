@@ -1,0 +1,308 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="dark"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>API | ZenForge Lab · panan13</title><meta name="author" content="panan13"><meta name="copyright" content="panan13"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#0d0d0d"><meta name="description" content="API 相关内容总结1. API 的基本概念API，全称为应用程序编程接口（Application Programming Interface），是一组定义了软件组件之间如何交互的协议和工具。API 为开发者提供了一种标准化的方式来访问操作系统、库或其他服务提供的功能和数据。通过 API，开发者可以调用其他程序或服务的功能，而无需了解底层实现的细节。这使得软件开发变得更加模块化、易于维护和扩展。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="API">
+<meta property="og:url" content="https://panan13.github.io/2024/08/25/API/index.html">
+<meta property="og:site_name" content="ZenForge Lab · panan13">
+<meta property="og:description" content="API 相关内容总结1. API 的基本概念API，全称为应用程序编程接口（Application Programming Interface），是一组定义了软件组件之间如何交互的协议和工具。API 为开发者提供了一种标准化的方式来访问操作系统、库或其他服务提供的功能和数据。通过 API，开发者可以调用其他程序或服务的功能，而无需了解底层实现的细节。这使得软件开发变得更加模块化、易于维护和扩展。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://panan13.github.io/img/cover-3dic-eda.webp">
+<meta property="article:published_time" content="2024-08-25T14:47:40.000Z">
+<meta property="article:modified_time" content="2026-12-31T03:25:16.327Z">
+<meta property="article:author" content="panan13">
+<meta property="article:tag" content="ZenForge OS">
+<meta property="article:tag" content="3D-IC EDA">
+<meta property="article:tag" content="OpenROAD">
+<meta property="article:tag" content="Linux From Scratch">
+<meta property="article:tag" content="Rust">
+<meta property="article:tag" content="C++23">
+<meta property="article:tag" content="Hexo Butterfly">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://panan13.github.io/img/cover-3dic-eda.webp"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "API",
+  "url": "https://panan13.github.io/2024/08/25/API/",
+  "image": "https://panan13.github.io/img/cover-3dic-eda.webp",
+  "datePublished": "2024-08-25T14:47:40.000Z",
+  "dateModified": "2026-12-31T03:25:16.327Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "panan13",
+      "url": "https://github.com/panan13"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="https://panan13.github.io/2024/08/25/API/index.html"><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'undefined')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'undefined')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":true,"top_n_per_article":2,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":380,"highlightFullpage":true,"highlightMacStyle":true},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: '/pluginsSrc/@egjs/infinitegrid/dist/infinitegrid.min.js',
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'API',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><link rel="stylesheet" href="/vendor/katex/katex.min.css"><link rel="stylesheet" href="/css/zenforge-glass.css"><meta name="generator" content="Hexo 7.3.0"><link rel="alternate" href="/atom.xml" title="ZenForge Lab · panan13" type="application/atom+xml">
+</head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">52</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">84</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-house"></i><span> 首页</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-layer-group"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/archives/"><i class="fa-fw fas fa-box-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/categories/"><i class="fa-fw fas fa-folder-tree"></i><span> 分类</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/projects/"><i class="fa-fw fas fa-microchip"></i><span> 作品展</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user-astronaut"></i><span> 关于</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg fixed" id="page-header" style="background-image: url(/img/cover-3dic-eda.webp);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" src="/img/favicon.png" alt="Logo"><span class="site-name">ZenForge Lab · panan13</span></a><a class="nav-page-title" href="/"><span class="site-name">API</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-house"></i><span> 首页</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-layer-group"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/archives/"><i class="fa-fw fas fa-box-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/categories/"><i class="fa-fw fas fa-folder-tree"></i><span> 分类</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/projects/"><i class="fa-fw fas fa-microchip"></i><span> 作品展</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user-astronaut"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">API</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2024-08-25T14:47:40.000Z" title="发表于 2024-08-25 22:47:40">2024-08-25</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-31T03:25:16.327Z" title="更新于 2026-12-31 11:25:16">2026-12-31</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/">技术笔记</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><i class="far fa-file-word fa-fw post-meta-icon"></i><span class="post-meta-label">总字数:</span><span class="word-count">1486</span><span class="post-meta-separator">|</span><i class="far fa-clock fa-fw post-meta-icon"></i><span class="post-meta-label">阅读时长:</span><span>6 分钟</span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><h3 id="API-相关内容总结"><a href="#API-相关内容总结" class="headerlink" title="API 相关内容总结"></a>API 相关内容总结</h3><h4 id="1-API-的基本概念"><a href="#1-API-的基本概念" class="headerlink" title="1. API 的基本概念"></a>1. <strong>API 的基本概念</strong></h4><p>API，全称为应用程序编程接口（Application Programming Interface），是一组定义了软件组件之间如何交互的协议和工具。API 为开发者提供了一种标准化的方式来访问操作系统、库或其他服务提供的功能和数据。通过 API，开发者可以调用其他程序或服务的功能，而无需了解底层实现的细节。这使得软件开发变得更加模块化、易于维护和扩展。</p>
+<h4 id="2-API-的使用场景"><a href="#2-API-的使用场景" class="headerlink" title="2. API 的使用场景"></a>2. <strong>API 的使用场景</strong></h4><p>API 广泛应用于各种软件开发场景，包括但不限于：</p>
+<ul>
+<li><strong>数据传输</strong>：API 常用于在不同系统或服务之间传输数据。例如，前端应用可以通过 REST API 从后端获取数据，展示在网页或应用中。</li>
+<li><strong>服务集成</strong>：API 允许开发者将不同的服务集成到他们的应用程序中。例如，支付 API 使得开发者可以在他们的应用中轻松实现支付功能，而不必从头构建整个支付系统。类似地，地图 API 可以嵌入地图服务，提供位置和导航功能。</li>
+<li><strong>自动化任务</strong>：通过 API，开发者可以自动化处理任务，比如利用云服务 API 批量处理图像或分析数据。</li>
+<li><strong>扩展功能</strong>：通过第三方 API，开发者可以为现有应用添加新的功能，而无需完全重新开发。例如，使用社交媒体 API 集成登录功能。</li>
+</ul>
+<h4 id="3-常见的-API-类型"><a href="#3-常见的-API-类型" class="headerlink" title="3. 常见的 API 类型"></a>3. <strong>常见的 API 类型</strong></h4><p>根据使用场景和技术实现，API 可以分为多种类型，以下是其中几种常见的类型：</p>
+<ul>
+<li><strong>REST API</strong>：基于 HTTP 协议的 API，它采用标准的 HTTP 方法（如 GET、POST、PUT、DELETE）来执行不同的操作。REST API 是目前最广泛使用的一种 API 类型，因其简单、灵活和兼容性好而被大量应用于 Web 开发。</li>
+<li><strong>GraphQL API</strong>：一种提供更灵活数据查询的 API 类型。与 REST API 不同，GraphQL 允许客户端指定所需的数据结构，从而避免获取不必要的数据。GraphQL 适用于需要高效数据查询和复杂数据结构的应用。</li>
+<li><strong>SOAP API</strong>：基于 XML 的消息协议，用于网络服务的通信。SOAP API 具有严格的标准和安全性，常用于企业级应用和金融系统。</li>
+<li><strong>WebSocket API</strong>：用于实时数据通信的 API，特别适合需要持续连接的应用，如实时聊天、在线游戏或股票行情系统。</li>
+</ul>
+<h4 id="4-API-的安全性"><a href="#4-API-的安全性" class="headerlink" title="4. API 的安全性"></a>4. <strong>API 的安全性</strong></h4><p>在使用 API 时，安全性是一个重要的考虑因素，尤其是在涉及敏感数据或关键操作时。常见的 API 安全措施包括：</p>
+<ul>
+<li><strong>身份验证</strong>：使用 API 密钥、OAuth 等机制来验证调用者的身份，确保只有授权用户可以访问 API。</li>
+<li><strong>加密</strong>：使用 HTTPS 协议来加密传输的数据，防止数据在传输过程中被窃取或篡改。</li>
+<li><strong>限流</strong>：设置 API 调用频率的限制，以防止滥用或 DDoS 攻击。</li>
+</ul>
+<h2 id="VS-Code-的-settings-json-文件配置实际上是通过预留的-API-接口实现的。VS-Code-通过其扩展-API-提供了一种机制，允许开发者定义和管理与其扩展相关的配置设置。这些配置项可以直接在用户的-settings-json-文件中进行设置或修改。"><a href="#VS-Code-的-settings-json-文件配置实际上是通过预留的-API-接口实现的。VS-Code-通过其扩展-API-提供了一种机制，允许开发者定义和管理与其扩展相关的配置设置。这些配置项可以直接在用户的-settings-json-文件中进行设置或修改。" class="headerlink" title="VS Code 的 settings.json 文件配置实际上是通过预留的 API 接口实现的。VS Code 通过其扩展 API 提供了一种机制，允许开发者定义和管理与其扩展相关的配置设置。这些配置项可以直接在用户的 settings.json 文件中进行设置或修改。"></a>VS Code 的 <code>settings.json</code> 文件配置实际上是通过预留的 API 接口实现的。VS Code 通过其扩展 API 提供了一种机制，允许开发者定义和管理与其扩展相关的配置设置。这些配置项可以直接在用户的 <code>settings.json</code> 文件中进行设置或修改。</h2><h3 id="具体来说，VS-Code-提供了以下机制来支持配置管理："><a href="#具体来说，VS-Code-提供了以下机制来支持配置管理：" class="headerlink" title="具体来说，VS Code 提供了以下机制来支持配置管理："></a>具体来说，VS Code 提供了以下机制来支持配置管理：</h3><h3 id="1-Configuration-API"><a href="#1-Configuration-API" class="headerlink" title="1. Configuration API"></a>1. <strong>Configuration API</strong></h3><p>VS Code 的扩展可以使用 <code>vscode.workspace.getConfiguration()</code> 方法来访问和修改用户的配置设置。这些配置项通常是在 <code>package.json</code> 文件中通过 <code>contributes.configuration</code> 字段声明的。</p>
+<figure class="highlight json"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"><span class="punctuation">&#123;</span></span><br><span class="line">  <span class="attr">&quot;contributes&quot;</span><span class="punctuation">:</span> <span class="punctuation">&#123;</span></span><br><span class="line">    <span class="attr">&quot;configuration&quot;</span><span class="punctuation">:</span> <span class="punctuation">&#123;</span></span><br><span class="line">      <span class="attr">&quot;type&quot;</span><span class="punctuation">:</span> <span class="string">&quot;object&quot;</span><span class="punctuation">,</span></span><br><span class="line">      <span class="attr">&quot;title&quot;</span><span class="punctuation">:</span> <span class="string">&quot;My Extension Configuration&quot;</span><span class="punctuation">,</span></span><br><span class="line">      <span class="attr">&quot;properties&quot;</span><span class="punctuation">:</span> <span class="punctuation">&#123;</span></span><br><span class="line">        <span class="attr">&quot;myExtension.someSetting&quot;</span><span class="punctuation">:</span> <span class="punctuation">&#123;</span></span><br><span class="line">          <span class="attr">&quot;type&quot;</span><span class="punctuation">:</span> <span class="string">&quot;string&quot;</span><span class="punctuation">,</span></span><br><span class="line">          <span class="attr">&quot;default&quot;</span><span class="punctuation">:</span> <span class="string">&quot;default value&quot;</span><span class="punctuation">,</span></span><br><span class="line">          <span class="attr">&quot;description&quot;</span><span class="punctuation">:</span> <span class="string">&quot;A description of what this setting does.&quot;</span></span><br><span class="line">        <span class="punctuation">&#125;</span></span><br><span class="line">      <span class="punctuation">&#125;</span></span><br><span class="line">    <span class="punctuation">&#125;</span></span><br><span class="line">  <span class="punctuation">&#125;</span></span><br><span class="line"><span class="punctuation">&#125;</span></span><br></pre></td></tr></table></figure>
+
+<p>上述代码定义了一个配置项 <code>myExtension.someSetting</code>，用户可以在 <code>settings.json</code> 中设置这个项，扩展可以通过 <code>getConfiguration</code> API 访问该值。</p>
+<h3 id="2-Package-json-Configuration-Schema"><a href="#2-Package-json-Configuration-Schema" class="headerlink" title="2. Package.json Configuration Schema"></a>2. <strong>Package.json Configuration Schema</strong></h3><p>在 <code>package.json</code> 中，通过 <code>contributes.configuration</code> 字段，开发者可以定义其扩展相关的配置项。这些配置项会自动出现在 VS Code 的设置界面中，并且用户可以通过编辑 <code>settings.json</code> 文件来修改这些设置。</p>
+<h3 id="3-Settings-Sync"><a href="#3-Settings-Sync" class="headerlink" title="3. Settings Sync"></a>3. <strong>Settings Sync</strong></h3><p>VS Code 提供了设置同步功能，这使得用户的配置项可以在多个设备间同步。这些配置项同样是通过 VS Code 的 API 接口来管理的，确保用户在不同设备上使用相同的配置。</p>
+<h3 id="4-Configuration-Change-Events"><a href="#4-Configuration-Change-Events" class="headerlink" title="4. Configuration Change Events"></a>4. <strong>Configuration Change Events</strong></h3><p>VS Code 还提供了监听配置变更的事件，当用户修改 <code>settings.json</code> 文件时，扩展可以使用这些事件来动态更新其行为。例如，通过 <code>vscode.workspace.onDidChangeConfiguration</code> 事件，扩展可以在配置变更时自动调整设置。</p>
+<h3 id="5-LaTeX-Workshop-例子"><a href="#5-LaTeX-Workshop-例子" class="headerlink" title="5. LaTeX Workshop 例子"></a>5. <strong>LaTeX Workshop 例子</strong></h3><p>以 LaTeX Workshop 为例，它通过 <code>package.json</code> 文件中的配置声明了多个可配置项，如编译命令、预览设置等。用户可以通过编辑 <code>settings.json</code> 文件，来配置如 <code>latex-workshop.latex.tools</code> 等选项。LaTeX Workshop 扩展则通过 VS Code 提供的 API 来读取这些配置并应用到扩展的功能中。</p>
+<h3 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h3><p>VS Code 的 <code>settings.json</code> 配置是通过预留的 API 接口实现的，扩展开发者可以通过定义配置项和使用相关的 API 来管理这些配置。用户可以在 <code>settings.json</code> 中直接配置这些设置，而扩展则通过 API 动态获取和应用这些配置，从而实现灵活的配置管理。</p>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a target="_blank" rel="noopener" href="https://github.com/panan13">panan13</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://panan13.github.io/2024/08/25/API/">https://panan13.github.io/2024/08/25/API/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://panan13.github.io" target="_blank">ZenForge Lab · panan13</a>！</span></div></div><div class="tag_share"><div class="post-share"><div class="social-share" data-image="/img/cover-3dic-eda.webp" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="/pluginsSrc/butterfly-extsrc/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="/pluginsSrc/butterfly-extsrc/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related  no-desc" href="/2024/08/25/%E4%BF%A1%E6%81%AF%E8%AE%BA%E4%B8%8E%E7%BC%96%E7%A0%81%E5%8E%9F%E7%90%86/" title="信息论与编码原理"><img class="cover" src="/img/cover-fluid-gpu.webp" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post"><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">信息论与编码原理</div></div></div></a><a class="pagination-related" href="/2024/08/25/python%E7%9A%84%E8%91%97%E5%90%8D%E5%BA%93/" title="python的著名库"><img class="cover" src="/img/cover-zenforge-os.webp" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post"><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">python的著名库</div></div><div class="info-2"><div class="info-item-1">Python 拥有丰富且强大的库生态系统，使其成为各种应用领域的首选编程语言。以下是一些 Python 中最著名和常用的库，这些库涵盖了数据科学、机器学习、Web 开发、自动化、图像处理等多个领域。1. NumPy领域: 科学计算  简介: NumPy 是 Python 中用于科学计算的基础库，提供了支持高维数组和矩阵运算的强大功能，以及大量用于操作这...</div></div></div></a></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">panan13</div><div class="author-info-description">Yaojie Qiu · 3D-IC EDA / ZenForge OS / Rust & C++23 / AI 工程探索者</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">52</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">84</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/panan13"><i class="fab fa-github"></i><span>Follow @panan13</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/panan13" target="_blank" title="GitHub 主页"><i class="fab fa-github" style="color: #38bdf8;"></i></a><a class="social-icon" href="/projects/" target="_blank" title="实验室作品展"><i class="fas fa-microchip" style="color: #a855f7;"></i></a><a class="social-icon" href="/atom.xml" target="_blank" title="RSS 订阅"><i class="fas fa-rss" style="color: #f59e0b;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content"><div class="zf-announce-box">
+  <div class="zf-status-dot"><span></span>ZenForge OS 1.0 · 在线运行中</div>
+  <p>欢迎来到 <b>ZenForge Lab</b>！本站收录 52 篇技术沉淀，涵盖 <b>3D-IC EDA</b>、<b>LFS 内核定制</b>、<b>FPGA/Verilog</b> 与 <b>AI 工作站</b>。</p>
+  <div class="zf-kbd-hint">快捷键：<kbd>Ctrl</kbd>+<kbd>K</kbd> 站内搜索 · <b>右键</b> 呼出快捷菜单</div>
+</div></div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-3"><a class="toc-link" href="#API-%E7%9B%B8%E5%85%B3%E5%86%85%E5%AE%B9%E6%80%BB%E7%BB%93"><span class="toc-text">API 相关内容总结</span></a><ol class="toc-child"><li class="toc-item toc-level-4"><a class="toc-link" href="#1-API-%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5"><span class="toc-text">1. API 的基本概念</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#2-API-%E7%9A%84%E4%BD%BF%E7%94%A8%E5%9C%BA%E6%99%AF"><span class="toc-text">2. API 的使用场景</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#3-%E5%B8%B8%E8%A7%81%E7%9A%84-API-%E7%B1%BB%E5%9E%8B"><span class="toc-text">3. 常见的 API 类型</span></a></li><li class="toc-item toc-level-4"><a class="toc-link" href="#4-API-%E7%9A%84%E5%AE%89%E5%85%A8%E6%80%A7"><span class="toc-text">4. API 的安全性</span></a></li></ol></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#VS-Code-%E7%9A%84-settings-json-%E6%96%87%E4%BB%B6%E9%85%8D%E7%BD%AE%E5%AE%9E%E9%99%85%E4%B8%8A%E6%98%AF%E9%80%9A%E8%BF%87%E9%A2%84%E7%95%99%E7%9A%84-API-%E6%8E%A5%E5%8F%A3%E5%AE%9E%E7%8E%B0%E7%9A%84%E3%80%82VS-Code-%E9%80%9A%E8%BF%87%E5%85%B6%E6%89%A9%E5%B1%95-API-%E6%8F%90%E4%BE%9B%E4%BA%86%E4%B8%80%E7%A7%8D%E6%9C%BA%E5%88%B6%EF%BC%8C%E5%85%81%E8%AE%B8%E5%BC%80%E5%8F%91%E8%80%85%E5%AE%9A%E4%B9%89%E5%92%8C%E7%AE%A1%E7%90%86%E4%B8%8E%E5%85%B6%E6%89%A9%E5%B1%95%E7%9B%B8%E5%85%B3%E7%9A%84%E9%85%8D%E7%BD%AE%E8%AE%BE%E7%BD%AE%E3%80%82%E8%BF%99%E4%BA%9B%E9%85%8D%E7%BD%AE%E9%A1%B9%E5%8F%AF%E4%BB%A5%E7%9B%B4%E6%8E%A5%E5%9C%A8%E7%94%A8%E6%88%B7%E7%9A%84-settings-json-%E6%96%87%E4%BB%B6%E4%B8%AD%E8%BF%9B%E8%A1%8C%E8%AE%BE%E7%BD%AE%E6%88%96%E4%BF%AE%E6%94%B9%E3%80%82"><span class="toc-text">VS Code 的 settings.json 文件配置实际上是通过预留的 API 接口实现的。VS Code 通过其扩展 API 提供了一种机制，允许开发者定义和管理与其扩展相关的配置设置。这些配置项可以直接在用户的 settings.json 文件中进行设置或修改。</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%85%B7%E4%BD%93%E6%9D%A5%E8%AF%B4%EF%BC%8CVS-Code-%E6%8F%90%E4%BE%9B%E4%BA%86%E4%BB%A5%E4%B8%8B%E6%9C%BA%E5%88%B6%E6%9D%A5%E6%94%AF%E6%8C%81%E9%85%8D%E7%BD%AE%E7%AE%A1%E7%90%86%EF%BC%9A"><span class="toc-text">具体来说，VS Code 提供了以下机制来支持配置管理：</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-Configuration-API"><span class="toc-text">1. Configuration API</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-Package-json-Configuration-Schema"><span class="toc-text">2. Package.json Configuration Schema</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-Settings-Sync"><span class="toc-text">3. Settings Sync</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-Configuration-Change-Events"><span class="toc-text">4. Configuration Change Events</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-LaTeX-Workshop-%E4%BE%8B%E5%AD%90"><span class="toc-text">5. LaTeX Workshop 例子</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%80%BB%E7%BB%93"><span class="toc-text">总结</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/2026/12/31/hexo-butterfly-dynamic-optimization-guide/" title="Hexo + Butterfly 旗舰动态美化与性能调优全指南：毛玻璃、粒子星网、PJAX 与双端部署"><img src="/img/cover-apps.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Hexo + Butterfly 旗舰动态美化与性能调优全指南：毛玻璃、粒子星网、PJAX 与双端部署"/></a><div class="content"><a class="title" href="/2026/12/31/hexo-butterfly-dynamic-optimization-guide/" title="Hexo + Butterfly 旗舰动态美化与性能调优全指南：毛玻璃、粒子星网、PJAX 与双端部署">Hexo + Butterfly 旗舰动态美化与性能调优全指南：毛玻璃、粒子星网、PJAX 与双端部署</a><time datetime="2026-12-31T03:00:00.000Z" title="发表于 2026-12-31 11:00:00">2026-12-31</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/31/zenforge-os-1-0-build-log/" title="从零编译 ZenForge OS 1.0：面向 Ryzen 9 9950X 与 RTX 5070 的定制 Linux 操作系统全记录"><img src="/img/cover-zenforge-os.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="从零编译 ZenForge OS 1.0：面向 Ryzen 9 9950X 与 RTX 5070 的定制 Linux 操作系统全记录"/></a><div class="content"><a class="title" href="/2026/12/31/zenforge-os-1-0-build-log/" title="从零编译 ZenForge OS 1.0：面向 Ryzen 9 9950X 与 RTX 5070 的定制 Linux 操作系统全记录">从零编译 ZenForge OS 1.0：面向 Ryzen 9 9950X 与 RTX 5070 的定制 Linux 操作系统全记录</a><time datetime="2026-12-31T02:30:00.000Z" title="发表于 2026-12-31 10:30:00">2026-12-31</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/30/asap7-7nm-3dic-open-eda-flow/" title="ASAP7 7nm 3D-IC 开源后端流片实践：从 RTL 综合到 KLayout 双层版图签核"><img src="/img/cover-3dic-eda.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="ASAP7 7nm 3D-IC 开源后端流片实践：从 RTL 综合到 KLayout 双层版图签核"/></a><div class="content"><a class="title" href="/2026/12/30/asap7-7nm-3dic-open-eda-flow/" title="ASAP7 7nm 3D-IC 开源后端流片实践：从 RTL 综合到 KLayout 双层版图签核">ASAP7 7nm 3D-IC 开源后端流片实践：从 RTL 综合到 KLayout 双层版图签核</a><time datetime="2026-12-30T13:00:00.000Z" title="发表于 2026-12-30 21:00:00">2026-12-30</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/30/local-ai-workstation-ollama-codex-antigravity/" title="本地大模型与 AI 编程工作站：Ollama CUDA 13、Codex CLI 与 Antigravity 协同实践"><img src="/img/cover-ai-station.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="本地大模型与 AI 编程工作站：Ollama CUDA 13、Codex CLI 与 Antigravity 协同实践"/></a><div class="content"><a class="title" href="/2026/12/30/local-ai-workstation-ollama-codex-antigravity/" title="本地大模型与 AI 编程工作站：Ollama CUDA 13、Codex CLI 与 Antigravity 协同实践">本地大模型与 AI 编程工作站：Ollama CUDA 13、Codex CLI 与 Antigravity 协同实践</a><time datetime="2026-12-30T08:00:00.000Z" title="发表于 2026-12-30 16:00:00">2026-12-30</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2024/09/27/gentoo%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97/" title="gentoo安装指南"><img src="/img/cover-fluid-gpu.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="gentoo安装指南"/></a><div class="content"><a class="title" href="/2024/09/27/gentoo%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97/" title="gentoo安装指南">gentoo安装指南</a><time datetime="2024-09-27T14:33:01.000Z" title="发表于 2024-09-27 22:33:01">2024-09-27</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2024 - 2026 By panan13</span></div><div class="footer_custom_text">Built natively on ZenForge OS 1.0 (Ryzen 9 9950X · RTX 5070) · Powered by Hexo & Butterfly</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><div class="js-pjax"></div><script src="/vendor/katex/katex.min.js"></script><script src="/vendor/katex/contrib/auto-render.min.js"></script><script src="/vendor/mermaid/mermaid.min.js"></script><script src="/js/zenforge-fx.js"></script><script src="/vendor/pjax/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"]):not([data-fancybox])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      if (!item.parentNode) return
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || ''
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    const responseURL = e.request && e.request.responseURL
+    if (e.request && e.request.status === 404) {
+      false
+        ? pjax.loadUrl('/404.html')
+        : responseURL && (window.location.href = responseURL)
+    } else if (responseURL) {
+      window.location.href = responseURL
+    }
+  })
+})</script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索文章、3D-IC、Linux、Rust、FPGA... (Ctrl+K)" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div></body></html>

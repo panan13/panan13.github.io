@@ -1,0 +1,298 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="dark"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>2024年08月 | ZenForge Lab · panan13</title><meta name="author" content="panan13"><meta name="copyright" content="panan13"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#0d0d0d"><meta name="description" content="Yaojie Qiu (panan13) 的个人技术与科研空间 — 3D-IC 开源 EDA、ZenForge OS 1.0 (Linux From Scratch)、FPGA&#x2F;Verilog、Rust&#x2F;C++23 与 AI 工作站。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2024年08月">
+<meta property="og:url" content="https://panan13.github.io/archives/2024/08/page/2/index.html">
+<meta property="og:site_name" content="ZenForge Lab · panan13">
+<meta property="og:description" content="Yaojie Qiu (panan13) 的个人技术与科研空间 — 3D-IC 开源 EDA、ZenForge OS 1.0 (Linux From Scratch)、FPGA&#x2F;Verilog、Rust&#x2F;C++23 与 AI 工作站。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://panan13.github.io/img/avatar.webp">
+<meta property="article:author" content="panan13">
+<meta property="article:tag" content="ZenForge OS">
+<meta property="article:tag" content="3D-IC EDA">
+<meta property="article:tag" content="OpenROAD">
+<meta property="article:tag" content="Linux From Scratch">
+<meta property="article:tag" content="Rust">
+<meta property="article:tag" content="C++23">
+<meta property="article:tag" content="Hexo Butterfly">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://panan13.github.io/img/avatar.webp"><script type="application/ld+json"></script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="https://panan13.github.io/archives/2024/08/page/2/index.html"><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'undefined')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', 'undefined')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":true,"top_n_per_article":2,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":380,"highlightFullpage":true,"highlightMacStyle":true},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: '/pluginsSrc/@egjs/infinitegrid/dist/infinitegrid.min.js',
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: true,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '2024年08月',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'archive'
+}</script><link rel="stylesheet" href="/vendor/katex/katex.min.css"><link rel="stylesheet" href="/css/zenforge-glass.css"><meta name="generator" content="Hexo 7.3.0"><link rel="alternate" href="/atom.xml" title="ZenForge Lab · panan13" type="application/atom+xml">
+</head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">52</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">84</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-house"></i><span> 首页</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-layer-group"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/archives/"><i class="fa-fw fas fa-box-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/categories/"><i class="fa-fw fas fa-folder-tree"></i><span> 分类</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/projects/"><i class="fa-fw fas fa-microchip"></i><span> 作品展</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user-astronaut"></i><span> 关于</span></a></div></div></div></div><div class="page" id="body-wrap"><header class="not-home-page fixed" id="page-header" style="background-image: url(/img/hero-open.webp);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" src="/img/favicon.png" alt="Logo"><span class="site-name">ZenForge Lab · panan13</span></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-house"></i><span> 首页</span></a></div><div class="menus_item"><span class="site-page group"><i class="fa-fw fas fa-layer-group"></i><span> 文章</span><i class="fas fa-chevron-down"></i></span><ul class="menus_item_child"><li><a class="site-page child" href="/archives/"><i class="fa-fw fas fa-box-archive"></i><span> 归档</span></a></li><li><a class="site-page child" href="/categories/"><i class="fa-fw fas fa-folder-tree"></i><span> 分类</span></a></li><li><a class="site-page child" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></li></ul></div><div class="menus_item"><a class="site-page" href="/projects/"><i class="fa-fw fas fa-microchip"></i><span> 作品展</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user-astronaut"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="page-site-info"><h1 id="site-title">2024年08月</h1></div></header><main class="layout" id="content-inner"><div id="archive"><div class="article-sort-title">全部文章 - 38</div><div class="article-sort"><div class="article-sort-item year">2024</div><div class="article-sort-item"><a class="article-sort-item-img" href="/2024/08/26/python%E7%BB%8F%E5%85%B8%E5%BA%93%E4%BD%BF%E7%94%A8/" title="Python Libraries Summary"><img src="/img/cover-zenforge-os.webp" alt="Python Libraries Summary" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2024-08-26T04:00:00.000Z" title="发表于 2024-08-26 12:00:00">2024-08-26</time></div><a class="article-sort-item-title" href="/2024/08/26/python%E7%BB%8F%E5%85%B8%E5%BA%93%E4%BD%BF%E7%94%A8/" title="Python Libraries Summary">Python Libraries Summary</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2024/08/26/matlab/" title="MATLAB 基本用法详解"><img src="/img/cover-ai-station.webp" alt="MATLAB 基本用法详解" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2024-08-25T16:00:00.000Z" title="发表于 2024-08-26 00:00:00">2024-08-26</time></div><a class="article-sort-item-title" href="/2024/08/26/matlab/" title="MATLAB 基本用法详解">MATLAB 基本用法详解</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2024/08/26/python%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0/" title="Python 语法总览"><img src="/img/cover-fluid-gpu.webp" alt="Python 语法总览" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2024-08-25T16:00:00.000Z" title="发表于 2024-08-26 00:00:00">2024-08-26</time></div><a class="article-sort-item-title" href="/2024/08/26/python%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0/" title="Python 语法总览">Python 语法总览</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2024/08/25/vscode%E9%85%8D%E7%BD%AEjson/" title="vscode配置json"><img src="/img/cover-apps.webp" alt="vscode配置json" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2024-08-25T15:01:27.000Z" title="发表于 2024-08-25 23:01:27">2024-08-25</time></div><a class="article-sort-item-title" href="/2024/08/25/vscode%E9%85%8D%E7%BD%AEjson/" title="vscode配置json">vscode配置json</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2024/08/25/python%E7%9A%84%E8%91%97%E5%90%8D%E5%BA%93/" title="python的著名库"><img src="/img/cover-zenforge-os.webp" alt="python的著名库" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2024-08-25T14:47:52.000Z" title="发表于 2024-08-25 22:47:52">2024-08-25</time></div><a class="article-sort-item-title" href="/2024/08/25/python%E7%9A%84%E8%91%97%E5%90%8D%E5%BA%93/" title="python的著名库">python的著名库</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2024/08/25/API/" title="API"><img src="/img/cover-3dic-eda.webp" alt="API" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2024-08-25T14:47:40.000Z" title="发表于 2024-08-25 22:47:40">2024-08-25</time></div><a class="article-sort-item-title" href="/2024/08/25/API/" title="API">API</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2024/08/25/%E4%BF%A1%E6%81%AF%E8%AE%BA%E4%B8%8E%E7%BC%96%E7%A0%81%E5%8E%9F%E7%90%86/" title="信息论与编码原理"><img src="/img/cover-fluid-gpu.webp" alt="信息论与编码原理" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2024-08-25T14:47:29.000Z" title="发表于 2024-08-25 22:47:29">2024-08-25</time></div><a class="article-sort-item-title" href="/2024/08/25/%E4%BF%A1%E6%81%AF%E8%AE%BA%E4%B8%8E%E7%BC%96%E7%A0%81%E5%8E%9F%E7%90%86/" title="信息论与编码原理">信息论与编码原理</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2024/08/25/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86/" title="通信原理"><img src="/img/cover-settings.webp" alt="通信原理" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2024-08-25T14:47:04.000Z" title="发表于 2024-08-25 22:47:04">2024-08-25</time></div><a class="article-sort-item-title" href="/2024/08/25/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86/" title="通信原理">通信原理</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2024/08/25/%E9%9A%8F%E6%9C%BA%E4%BF%A1%E5%8F%B7%E5%88%86%E6%9E%90/" title="随机信号分析"><img src="/img/cover-zenforge-os.webp" alt="随机信号分析" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2024-08-25T14:46:52.000Z" title="发表于 2024-08-25 22:46:52">2024-08-25</time></div><a class="article-sort-item-title" href="/2024/08/25/%E9%9A%8F%E6%9C%BA%E4%BF%A1%E5%8F%B7%E5%88%86%E6%9E%90/" title="随机信号分析">随机信号分析</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2024/08/25/%E6%95%B0%E5%AD%97%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/" title="数字信号处理"><img src="/img/cover-apps.webp" alt="数字信号处理" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2024-08-25T14:46:41.000Z" title="发表于 2024-08-25 22:46:41">2024-08-25</time></div><a class="article-sort-item-title" href="/2024/08/25/%E6%95%B0%E5%AD%97%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/" title="数字信号处理">数字信号处理</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2024/08/25/kali-linux%E5%90%8D%E8%A8%80/" title="kali linux名言"><img src="/img/cover-3dic-eda.webp" alt="kali linux名言" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2024-08-25T13:57:20.000Z" title="发表于 2024-08-25 21:57:20">2024-08-25</time></div><a class="article-sort-item-title" href="/2024/08/25/kali-linux%E5%90%8D%E8%A8%80/" title="kali linux名言">kali linux名言</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2024/08/25/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/" title="数学建模"><img src="/img/cover-bench.webp" alt="数学建模" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2024-08-25T13:21:49.000Z" title="发表于 2024-08-25 21:21:49">2024-08-25</time></div><a class="article-sort-item-title" href="/2024/08/25/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/" title="数学建模">数学建模</a></div></div></div><nav id="pagination"><div class="pagination"><a class="extend prev" rel="prev" href="/archives/2024/08/"><i class="fas fa-chevron-left fa-fw"></i></a><a class="page-number" href="/archives/2024/08/">1</a><span class="page-number current">2</span><a class="page-number" href="/archives/2024/08/page/3/">3</a><a class="page-number" href="/archives/2024/08/page/4/">4</a><a class="extend next" rel="next" href="/archives/2024/08/page/3/"><i class="fas fa-chevron-right fa-fw"></i></a></div></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.webp" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">panan13</div><div class="author-info-description">Yaojie Qiu · 3D-IC EDA / ZenForge OS / Rust & C++23 / AI 工程探索者</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">52</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">84</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">13</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/panan13"><i class="fab fa-github"></i><span>Follow @panan13</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/panan13" target="_blank" title="GitHub 主页"><i class="fab fa-github" style="color: #38bdf8;"></i></a><a class="social-icon" href="/projects/" target="_blank" title="实验室作品展"><i class="fas fa-microchip" style="color: #a855f7;"></i></a><a class="social-icon" href="/atom.xml" target="_blank" title="RSS 订阅"><i class="fas fa-rss" style="color: #f59e0b;"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content"><div class="zf-announce-box">
+  <div class="zf-status-dot"><span></span>ZenForge OS 1.0 · 在线运行中</div>
+  <p>欢迎来到 <b>ZenForge Lab</b>！本站收录 52 篇技术沉淀，涵盖 <b>3D-IC EDA</b>、<b>LFS 内核定制</b>、<b>FPGA/Verilog</b> 与 <b>AI 工作站</b>。</p>
+  <div class="zf-kbd-hint">快捷键：<kbd>Ctrl</kbd>+<kbd>K</kbd> 站内搜索 · <b>右键</b> 呼出快捷菜单</div>
+</div></div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/2026/12/31/hexo-butterfly-dynamic-optimization-guide/" title="Hexo + Butterfly 旗舰动态美化与性能调优全指南：毛玻璃、粒子星网、PJAX 与双端部署"><img src="/img/cover-apps.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Hexo + Butterfly 旗舰动态美化与性能调优全指南：毛玻璃、粒子星网、PJAX 与双端部署"/></a><div class="content"><a class="title" href="/2026/12/31/hexo-butterfly-dynamic-optimization-guide/" title="Hexo + Butterfly 旗舰动态美化与性能调优全指南：毛玻璃、粒子星网、PJAX 与双端部署">Hexo + Butterfly 旗舰动态美化与性能调优全指南：毛玻璃、粒子星网、PJAX 与双端部署</a><time datetime="2026-12-31T03:00:00.000Z" title="发表于 2026-12-31 11:00:00">2026-12-31</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/31/zenforge-os-1-0-build-log/" title="从零编译 ZenForge OS 1.0：面向 Ryzen 9 9950X 与 RTX 5070 的定制 Linux 操作系统全记录"><img src="/img/cover-zenforge-os.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="从零编译 ZenForge OS 1.0：面向 Ryzen 9 9950X 与 RTX 5070 的定制 Linux 操作系统全记录"/></a><div class="content"><a class="title" href="/2026/12/31/zenforge-os-1-0-build-log/" title="从零编译 ZenForge OS 1.0：面向 Ryzen 9 9950X 与 RTX 5070 的定制 Linux 操作系统全记录">从零编译 ZenForge OS 1.0：面向 Ryzen 9 9950X 与 RTX 5070 的定制 Linux 操作系统全记录</a><time datetime="2026-12-31T02:30:00.000Z" title="发表于 2026-12-31 10:30:00">2026-12-31</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/30/asap7-7nm-3dic-open-eda-flow/" title="ASAP7 7nm 3D-IC 开源后端流片实践：从 RTL 综合到 KLayout 双层版图签核"><img src="/img/cover-3dic-eda.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="ASAP7 7nm 3D-IC 开源后端流片实践：从 RTL 综合到 KLayout 双层版图签核"/></a><div class="content"><a class="title" href="/2026/12/30/asap7-7nm-3dic-open-eda-flow/" title="ASAP7 7nm 3D-IC 开源后端流片实践：从 RTL 综合到 KLayout 双层版图签核">ASAP7 7nm 3D-IC 开源后端流片实践：从 RTL 综合到 KLayout 双层版图签核</a><time datetime="2026-12-30T13:00:00.000Z" title="发表于 2026-12-30 21:00:00">2026-12-30</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/30/local-ai-workstation-ollama-codex-antigravity/" title="本地大模型与 AI 编程工作站：Ollama CUDA 13、Codex CLI 与 Antigravity 协同实践"><img src="/img/cover-ai-station.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="本地大模型与 AI 编程工作站：Ollama CUDA 13、Codex CLI 与 Antigravity 协同实践"/></a><div class="content"><a class="title" href="/2026/12/30/local-ai-workstation-ollama-codex-antigravity/" title="本地大模型与 AI 编程工作站：Ollama CUDA 13、Codex CLI 与 Antigravity 协同实践">本地大模型与 AI 编程工作站：Ollama CUDA 13、Codex CLI 与 Antigravity 协同实践</a><time datetime="2026-12-30T08:00:00.000Z" title="发表于 2026-12-30 16:00:00">2026-12-30</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2024/09/27/gentoo%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97/" title="gentoo安装指南"><img src="/img/cover-fluid-gpu.webp" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="gentoo安装指南"/></a><div class="content"><a class="title" href="/2024/09/27/gentoo%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97/" title="gentoo安装指南">gentoo安装指南</a><time datetime="2024-09-27T14:33:01.000Z" title="发表于 2024-09-27 22:33:01">2024-09-27</time></div></div></div></div><div class="card-widget card-categories"><div class="item-headline"><i class="fas fa-folder-open"></i><span>分类</span><a class="card-more-btn" href="/categories/" title="查看更多">
+      <i class="fas fa-angle-right"></i></a></div>
+          <ul class="card-category-list expandBtn" id="aside-cat-list">
+            <li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-%E4%B8%8E%E5%B7%A5%E4%BD%9C%E7%AB%99/"><span class="card-category-list-name">AI 与工作站</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E5%89%8D%E7%AB%AF%E4%B8%8E%E5%8D%9A%E5%AE%A2%E5%B7%A5%E7%A8%8B/"><span class="card-category-list-name">前端与博客工程</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/"><span class="card-category-list-name">开发工具</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E6%8A%80%E6%9C%AF/"><span class="card-category-list-name">技术</span><span class="card-category-list-count">3</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E6%8A%80%E6%9C%AF%E5%88%86%E4%BA%AB/"><span class="card-category-list-name">技术分享</span><span class="card-category-list-count">1</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"><span class="card-category-list-name">技术笔记</span><span class="card-category-list-count">38</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E6%8A%80%E6%9C%AF%E8%A7%A3%E6%9E%90/"><span class="card-category-list-name">技术解析</span><span class="card-category-list-count">2</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E7%9B%AE%E6%A0%87%E6%A3%80%E6%B5%8B/"><span class="card-category-list-name">目标检测</span><span class="card-category-list-count">1</span></a></li>
+          </ul></div><div class="card-widget card-tags"><div class="item-headline"><i class="fas fa-tags"></i><span>标签</span></div><div class="card-tag-cloud"><a href="/tags/Git/" style="font-size: 1.35em; color: rgb(50, 50, 188);">Git</a><a href="/tags/Bash/" style="font-size: 1.25em; color: rgb(122, 175, 77);">Bash</a><a href="/tags/PowerShell/" style="font-size: 1.15em; color: rgb(84, 50, 97);">PowerShell</a><a href="/tags/%E8%B7%A8%E5%B9%B3%E5%8F%B0/" style="font-size: 1.15em; color: rgb(50, 71, 50);">跨平台</a><a href="/tags/Flutter/" style="font-size: 1.25em; color: rgb(50, 167, 99);">Flutter</a><a href="/tags/Android/" style="font-size: 1.15em; color: rgb(186, 50, 143);">Android</a><a href="/tags/Dart/" style="font-size: 1.15em; color: rgb(50, 169, 164);">Dart</a><a href="/tags/%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97/" style="font-size: 1.15em; color: rgb(50, 171, 52);">开发指南</a><a href="/tags/3D-IC/" style="font-size: 1.15em; color: rgb(50, 50, 142);">3D-IC</a><a href="/tags/ASAP7/" style="font-size: 1.15em; color: rgb(105, 74, 50);">ASAP7</a><a href="/tags/OpenROAD/" style="font-size: 1.15em; color: rgb(93, 180, 158);">OpenROAD</a><a href="/tags/KLayout/" style="font-size: 1.15em; color: rgb(195, 146, 116);">KLayout</a><a href="/tags/VLSI-%E5%90%8E%E7%AB%AF/" style="font-size: 1.15em; color: rgb(68, 98, 148);">VLSI 后端</a><a href="/tags/Docker/" style="font-size: 1.15em; color: rgb(191, 50, 80);">Docker</a><a href="/tags/%E5%AE%B9%E5%99%A8/" style="font-size: 1.15em; color: rgb(146, 74, 50);">容器</a><a href="/tags/%E5%AD%A6%E4%B9%A0/" style="font-size: 1.45em; color: rgb(50, 50, 141);">学习</a><a href="/tags/%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BC%80%E5%8F%91/" style="font-size: 1.15em; color: rgb(66, 58, 50);">跨平台开发</a><a href="/tags/%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91/" style="font-size: 1.15em; color: rgb(58, 51, 114);">移动开发</a><a href="/tags/linux-gentoo-kde-grub-fstab-openrc/" style="font-size: 1.15em; color: rgb(50, 117, 50);">linux gentoo kde grub fstab openrc</a><a href="/tags/%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6/" style="font-size: 1.15em; color: rgb(50, 137, 158);">版本控制</a><a href="/tags/Hexo/" style="font-size: 1.35em; color: rgb(163, 50, 192);">Hexo</a><a href="/tags/Butterfly/" style="font-size: 1.15em; color: rgb(50, 61, 151);">Butterfly</a><a href="/tags/Glassmorphism/" style="font-size: 1.15em; color: rgb(84, 98, 121);">Glassmorphism</a><a href="/tags/GitHub-Pages/" style="font-size: 1.15em; color: rgb(142, 96, 84);">GitHub Pages</a><a href="/tags/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96/" style="font-size: 1.15em; color: rgb(123, 50, 106);">性能优化</a><a href="/tags/%E5%8D%9A%E5%AE%A2/" style="font-size: 1.15em; color: rgb(50, 66, 147);">博客</a><a href="/tags/Java-%E9%A1%B9%E7%9B%AE%E7%BB%93%E6%9E%84/" style="font-size: 1.15em; color: rgb(191, 50, 188);">Java, 项目结构</a><a href="/tags/Kubernetes/" style="font-size: 1.15em; color: rgb(109, 50, 186);">Kubernetes</a><a href="/tags/%E5%AE%B9%E5%99%A8%E7%BC%96%E6%8E%92/" style="font-size: 1.15em; color: rgb(50, 50, 76);">容器编排</a><a href="/tags/%E4%BA%91%E8%AE%A1%E7%AE%97/" style="font-size: 1.15em; color: rgb(82, 53, 50);">云计算</a><a href="/tags/LaTeX/" style="font-size: 1.15em; color: rgb(80, 50, 144);">LaTeX</a><a href="/tags/Ollama/" style="font-size: 1.15em; color: rgb(113, 200, 98);">Ollama</a><a href="/tags/Codex-CLI/" style="font-size: 1.15em; color: rgb(50, 76, 50);">Codex CLI</a><a href="/tags/Antigravity/" style="font-size: 1.15em; color: rgb(50, 150, 121);">Antigravity</a><a href="/tags/RTX-5070/" style="font-size: 1.25em; color: rgb(50, 51, 98);">RTX 5070</a><a href="/tags/CUDA/" style="font-size: 1.15em; color: rgb(50, 185, 100);">CUDA</a></div></div><div class="card-widget card-archives">
+    <div class="item-headline"><i class="fas fa-archive"></i><span>归档</span></div>
+  
+    <ul class="card-archive-list">
+      
+        <li class="card-archive-list-item">
+          <a class="card-archive-list-link" href="/archives/2026/12/">
+            <span class="card-archive-list-date">
+              2026年12月
+            </span>
+            <span class="card-archive-list-count">4</span>
+          </a>
+        </li>
+      
+        <li class="card-archive-list-item">
+          <a class="card-archive-list-link" href="/archives/2024/09/">
+            <span class="card-archive-list-date">
+              2024年09月
+            </span>
+            <span class="card-archive-list-count">10</span>
+          </a>
+        </li>
+      
+        <li class="card-archive-list-item">
+          <a class="card-archive-list-link" href="/archives/2024/08/">
+            <span class="card-archive-list-date">
+              2024年08月
+            </span>
+            <span class="card-archive-list-count">38</span>
+          </a>
+        </li>
+      
+    </ul>
+  </div><div class="card-widget card-webinfo"><div class="item-headline"><i class="fas fa-chart-line"></i><span>网站信息</span></div><div class="webinfo"><div class="webinfo-item"><div class="item-name">文章数目 :</div><div class="item-count">52</div></div><div class="webinfo-item"><div class="item-name">本站总字数 :</div><div class="item-count">58445</div></div><div class="webinfo-item"><div class="item-name">最后更新时间 :</div><div class="item-count" id="last-push-date" data-lastPushDate="2026-12-31T03:38:15.167Z"><i class="fa-solid fa-spinner fa-spin"></i></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2024 - 2026 By panan13</span></div><div class="footer_custom_text">Built natively on ZenForge OS 1.0 (Ryzen 9 9950X · RTX 5070) · Powered by Hexo & Butterfly</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><div class="js-pjax"></div><script src="/vendor/katex/katex.min.js"></script><script src="/vendor/katex/contrib/auto-render.min.js"></script><script src="/vendor/mermaid/mermaid.min.js"></script><script src="/js/zenforge-fx.js"></script><script src="/vendor/pjax/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"]):not([data-fancybox])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      if (!item.parentNode) return
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || ''
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    const responseURL = e.request && e.request.responseURL
+    if (e.request && e.request.status === 404) {
+      false
+        ? pjax.loadUrl('/404.html')
+        : responseURL && (window.location.href = responseURL)
+    } else if (responseURL) {
+      window.location.href = responseURL
+    }
+  })
+})</script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="搜索文章、3D-IC、Linux、Rust、FPGA... (Ctrl+K)" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js"></script></div></div></body></html>

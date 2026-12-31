@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>panan13</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://panan13.github.io/</id>
+  <link href="https://panan13.github.io/" rel="alternate"/>
+  <link href="https://panan13.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, panan13</rights>
+  <subtitle>禅意锻造 · 3D-IC EDA · Linux 内核与 AI 系统</subtitle>
+  <title>ZenForge Lab · panan13</title>
+  <updated>2026-12-31T03:26:23.378Z</updated>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="前端与博客工程" scheme="https://panan13.github.io/categories/%E5%89%8D%E7%AB%AF%E4%B8%8E%E5%8D%9A%E5%AE%A2%E5%B7%A5%E7%A8%8B/"/>
+    <category term="Hexo" scheme="https://panan13.github.io/tags/Hexo/"/>
+    <category term="Butterfly" scheme="https://panan13.github.io/tags/Butterfly/"/>
+    <category term="Glassmorphism" scheme="https://panan13.github.io/tags/Glassmorphism/"/>
+    <category term="GitHub Pages" scheme="https://panan13.github.io/tags/GitHub-Pages/"/>
+    <category term="性能优化" scheme="https://panan13.github.io/tags/%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96/"/>
+    <id>https://panan13.github.io/2026/12/31/hexo-butterfly-dynamic-optimization-guide/</id>
+    <link href="https://panan13.github.io/2026/12/31/hexo-butterfly-dynamic-optimization-guide/"/>
+    <published>2026-12-31T03:00:00.000Z</published>
+    <summary>博采 Heo、AnZhiYu、Fluid 与 ShokaX 众家之长，对 Hexo Butterfly 5.7 进行毛玻璃美学、动态交互、本地离线加速与 GitHub Actions 自动化全面升级。</summary>
+    <title>Hexo + Butterfly 旗舰动态美化与性能调优全指南：毛玻璃、粒子星网、PJAX 与双端部署</title>
+    <updated>2026-12-31T03:26:23.378Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="系统与内核" scheme="https://panan13.github.io/categories/%E7%B3%BB%E7%BB%9F%E4%B8%8E%E5%86%85%E6%A0%B8/"/>
+    <category term="RTX 5070" scheme="https://panan13.github.io/tags/RTX-5070/"/>
+    <category term="Linux From Scratch" scheme="https://panan13.github.io/tags/Linux-From-Scratch/"/>
+    <category term="Zen 5" scheme="https://panan13.github.io/tags/Zen-5/"/>
+    <category term="Wayland" scheme="https://panan13.github.io/tags/Wayland/"/>
+    <category term="ZenForge OS" scheme="https://panan13.github.io/tags/ZenForge-OS/"/>
+    <id>https://panan13.github.io/2026/12/31/zenforge-os-1-0-build-log/</id>
+    <link href="https://panan13.github.io/2026/12/31/zenforge-os-1-0-build-log/"/>
+    <published>2026-12-31T02:30:00.000Z</published>
+    <summary>从零构建 Linux 7.1.8-zenforge-zen5、GCC 16.2 -march=znver5 全栈工具链、RTX 5070 原生 GL/EGL 4K 144Hz 加速与 macOS 风格毛玻璃桌面。</summary>
+    <title>从零编译 ZenForge OS 1.0：面向 Ryzen 9 9950X 与 RTX 5070 的定制 Linux 操作系统全记录</title>
+    <updated>2026-12-31T03:30:53.601Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="芯片与 EDA" scheme="https://panan13.github.io/categories/%E8%8A%AF%E7%89%87%E4%B8%8E-EDA/"/>
+    <category term="3D-IC" scheme="https://panan13.github.io/tags/3D-IC/"/>
+    <category term="ASAP7" scheme="https://panan13.github.io/tags/ASAP7/"/>
+    <category term="OpenROAD" scheme="https://panan13.github.io/tags/OpenROAD/"/>
+    <category term="KLayout" scheme="https://panan13.github.io/tags/KLayout/"/>
+    <category term="VLSI 后端" scheme="https://panan13.github.io/tags/VLSI-%E5%90%8E%E7%AB%AF/"/>
+    <id>https://panan13.github.io/2026/12/30/asap7-7nm-3dic-open-eda-flow/</id>
+    <link href="https://panan13.github.io/2026/12/30/asap7-7nm-3dic-open-eda-flow/"/>
+    <published>2026-12-30T13:00:00.000Z</published>
+    <summary>基于 Yosys、OpenROAD、OpenSTA 与 KLayout 在 ASAP7 7nm 工艺节点跑通双层 3D-IC 物理设计、混合键合过孔阵列与版图可视化验证。</summary>
+    <title>ASAP7 7nm 3D-IC 开源后端流片实践：从 RTL 综合到 KLayout 双层版图签核</title>
+    <updated>2026-12-31T03:30:53.608Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="AI 与工作站" scheme="https://panan13.github.io/categories/AI-%E4%B8%8E%E5%B7%A5%E4%BD%9C%E7%AB%99/"/>
+    <category term="Ollama" scheme="https://panan13.github.io/tags/Ollama/"/>
+    <category term="Codex CLI" scheme="https://panan13.github.io/tags/Codex-CLI/"/>
+    <category term="Antigravity" scheme="https://panan13.github.io/tags/Antigravity/"/>
+    <category term="RTX 5070" scheme="https://panan13.github.io/tags/RTX-5070/"/>
+    <category term="CUDA" scheme="https://panan13.github.io/tags/CUDA/"/>
+    <id>https://panan13.github.io/2026/12/30/local-ai-workstation-ollama-codex-antigravity/</id>
+    <link href="https://panan13.github.io/2026/12/30/local-ai-workstation-ollama-codex-antigravity/"/>
+    <published>2026-12-30T08:00:00.000Z</published>
+    <summary>在 Ryzen 9 9950X + RTX 5070 平台上构建离线与云端协同的 AI 研发环境，覆盖本地推理、代理式编程与科研文献工作流。</summary>
+    <title>本地大模型与 AI 编程工作站：Ollama CUDA 13、Codex CLI 与 Antigravity 协同实践</title>
+    <updated>2026-12-31T03:30:53.616Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <category term="linux gentoo kde grub fstab openrc" scheme="https://panan13.github.io/tags/linux-gentoo-kde-grub-fstab-openrc/"/>
+    <id>https://panan13.github.io/2024/09/27/gentoo%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97/</id>
+    <link href="https://panan13.github.io/2024/09/27/gentoo%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97/"/>
+    <published>2024-09-27T14:33:01.000Z</published>
+    <summary>
+      <![CDATA[<p><img src="/../images/gentoo1.jpg" alt="gentoo安装和以及基础的配置" loading='lazy'><br><img src="/../images/gentoo2.jpg" alt="gentoo安装和以及基础的配置" load]]>
+    </summary>
+    <title>gentoo安装指南</title>
+    <updated>2026-12-31T03:25:16.609Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <id>https://panan13.github.io/2024/09/24/html5-css3%E5%AD%A6%E4%B9%A0/</id>
+    <link href="https://panan13.github.io/2024/09/24/html5-css3%E5%AD%A6%E4%B9%A0/"/>
+    <published>2024-09-24T03:59:58.000Z</published>
+    <summary>
+      <![CDATA[<p><img src="/../images/web1.jpg" alt="html5+css3学习笔记" loading='lazy'><br><img src="/../images/web2.jpg" alt="html5+css3学习笔记" loading='lazy']]>
+    </summary>
+    <title>html5+css3学习</title>
+    <updated>2026-12-31T03:25:16.604Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <id>https://panan13.github.io/2024/09/24/ppt%E5%AD%A6%E4%B9%A0/</id>
+    <link href="https://panan13.github.io/2024/09/24/ppt%E5%AD%A6%E4%B9%A0/"/>
+    <published>2024-09-24T03:59:45.000Z</published>
+    <summary>
+      <![CDATA[<p><img src="/../images/ppt1.jpg" alt="ppt学习笔记" loading='lazy'><br><img src="/../images/ppt2.jpg" alt="ppt学习笔记" loading='lazy'><br><img src=]]>
+    </summary>
+    <title>ppt学习</title>
+    <updated>2026-12-31T03:25:16.607Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF/"/>
+    <category term="Git" scheme="https://panan13.github.io/tags/Git/"/>
+    <category term="Bash" scheme="https://panan13.github.io/tags/Bash/"/>
+    <category term="PowerShell" scheme="https://panan13.github.io/tags/PowerShell/"/>
+    <id>https://panan13.github.io/2024/09/10/Git-Bash-%E5%92%8C-PowerShell-%E7%9A%84%E5%8C%BA%E5%88%AB/</id>
+    <link href="https://panan13.github.io/2024/09/10/Git-Bash-%E5%92%8C-PowerShell-%E7%9A%84%E5%8C%BA%E5%88%AB/"/>
+    <published>2024-09-09T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>在 Windows 操作系统上，<strong>Git Bash</strong> 和 <strong>PowerShell</strong> 是两种常用的命令行工具，它们在功能、设计理念和应用场景上有所不同。以下是它们的详细区别。</p>
+<h2 id="1-定义和背景"]]>
+    </summary>
+    <title>Git Bash 和 PowerShell 的区别</title>
+    <updated>2026-12-31T03:25:16.592Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF/"/>
+    <category term="Git" scheme="https://panan13.github.io/tags/Git/"/>
+    <category term="Bash" scheme="https://panan13.github.io/tags/Bash/"/>
+    <category term="跨平台" scheme="https://panan13.github.io/tags/%E8%B7%A8%E5%B9%B3%E5%8F%B0/"/>
+    <id>https://panan13.github.io/2024/09/10/Git-%E8%B7%A8%E5%B9%B3%E5%8F%B0%E4%B8%8E-Git-Bash-%E7%9A%84%E5%8C%BA%E5%88%AB/</id>
+    <link href="https://panan13.github.io/2024/09/10/Git-%E8%B7%A8%E5%B9%B3%E5%8F%B0%E4%B8%8E-Git-Bash-%E7%9A%84%E5%8C%BA%E5%88%AB/"/>
+    <published>2024-09-09T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>在使用 Git 时，很多人容易将 <strong>Git</strong> 和 <strong>Git Bash</strong> 混淆。实际上，Git 是跨平台的版本控制系统，而 Git Bash 是专为 Windows 用户提供类 Unix 环境的工具。让我们来详细区分]]>
+    </summary>
+    <title>Git 跨平台与 Git Bash 的区别</title>
+    <updated>2026-12-31T03:25:16.596Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF/"/>
+    <category term="编程语言" scheme="https://panan13.github.io/tags/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/"/>
+    <category term="性能" scheme="https://panan13.github.io/tags/%E6%80%A7%E8%83%BD/"/>
+    <category term="速度比较" scheme="https://panan13.github.io/tags/%E9%80%9F%E5%BA%A6%E6%AF%94%E8%BE%83/"/>
+    <id>https://panan13.github.io/2024/09/10/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E9%80%9F%E5%BA%A6%E5%AF%B9%E6%AF%94/</id>
+    <link href="https://panan13.github.io/2024/09/10/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E9%80%9F%E5%BA%A6%E5%AF%B9%E6%AF%94/"/>
+    <published>2024-09-09T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>在开发中，编程语言的执行速度是非常重要的参考指标。以下是20种常见编程语言的速度比较，按从快到慢的顺序进行排列。</p>
+<p><strong>注意</strong>，具体的执行速度取决于任务类型、编译器或解释器的版本，以及硬件环境等。</p>
+<h2 id="1-C"><]]>
+    </summary>
+    <title>20种常用编程语言的速度比较</title>
+    <updated>2026-12-31T03:25:16.602Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <id>https://panan13.github.io/2024/09/09/java%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/</id>
+    <link href="https://panan13.github.io/2024/09/09/java%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91/"/>
+    <published>2024-09-09T12:23:23.000Z</published>
+    <title>java游戏开发</title>
+    <updated>2026-12-31T03:25:16.578Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <category term="字节" scheme="https://panan13.github.io/tags/%E5%AD%97%E8%8A%82/"/>
+    <category term="位" scheme="https://panan13.github.io/tags/%E4%BD%8D/"/>
+    <category term="编码" scheme="https://panan13.github.io/tags/%E7%BC%96%E7%A0%81/"/>
+    <category term="存储类型" scheme="https://panan13.github.io/tags/%E5%AD%98%E5%82%A8%E7%B1%BB%E5%9E%8B/"/>
+    <category term="转换关系" scheme="https://panan13.github.io/tags/%E8%BD%AC%E6%8D%A2%E5%85%B3%E7%B3%BB/"/>
+    <id>https://panan13.github.io/2024/09/09/%E5%AD%97%E8%8A%82%E4%B8%8E%E4%BD%8D%E7%9A%84%E8%BD%AC%E6%8D%A2%E5%85%B3%E7%B3%BB/</id>
+    <link href="https://panan13.github.io/2024/09/09/%E5%AD%97%E8%8A%82%E4%B8%8E%E4%BD%8D%E7%9A%84%E8%BD%AC%E6%8D%A2%E5%85%B3%E7%B3%BB/"/>
+    <published>2024-09-08T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="1-字节与位的基础概念"><a href="#1-字节与位的基础概念" class="headerlink" title="1. 字节与位的基础概念"></a>1. 字节与位的基础概念</h2><ul>
+<li><strong>bit</strong>：位，又称比]]>
+    </summary>
+    <title>字节与位的转换关系及存储类型</title>
+    <updated>2026-12-31T03:25:16.584Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <id>https://panan13.github.io/2024/09/04/%E6%A6%82%E7%8E%87%E8%AE%BA%E5%AD%A6%E4%B9%A0/</id>
+    <link href="https://panan13.github.io/2024/09/04/%E6%A6%82%E7%8E%87%E8%AE%BA%E5%AD%A6%E4%B9%A0/"/>
+    <published>2024-09-04T10:44:31.000Z</published>
+    <title>概率论学习</title>
+    <updated>2026-12-31T03:25:16.575Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <id>https://panan13.github.io/2024/09/04/%E3%80%8A%E6%B4%BB%E7%9D%80%E3%80%8B%E8%AF%BB%E4%B9%A6%E6%84%9F%E6%82%9F/</id>
+    <link href="https://panan13.github.io/2024/09/04/%E3%80%8A%E6%B4%BB%E7%9D%80%E3%80%8B%E8%AF%BB%E4%B9%A6%E6%84%9F%E6%82%9F/"/>
+    <published>2024-09-04T10:44:14.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="《活着》：活着的艰难与生命的顽强"><a href="#《活着》：活着的艰难与生命的顽强" class="headerlink" title="《活着》：活着的艰难与生命的顽强"></a>《活着》：活着的艰难与生命的顽强</h3><h4 id="引言"><a hr]]>
+    </summary>
+    <title>《活着》读书感悟</title>
+    <updated>2026-12-31T03:25:16.573Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <category term="Java, 项目结构" scheme="https://panan13.github.io/tags/Java-%E9%A1%B9%E7%9B%AE%E7%BB%93%E6%9E%84/"/>
+    <id>https://panan13.github.io/2024/08/31/java%E5%AD%A6%E4%B9%A0/</id>
+    <link href="https://panan13.github.io/2024/08/31/java%E5%AD%A6%E4%B9%A0/"/>
+    <published>2024-08-31T02:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>Java是一种面向对象的编程语言，广泛应用于软件开发领域。以下是Java入门的几个关键知识点总结：</p>
+<h2 id="1-Java基础语法"><a href="#1-Java基础语法" class="headerlink" title="1. Java基础语法"></]]>
+    </summary>
+    <title>Java项目结构与代码示例</title>
+    <updated>2026-12-31T03:25:16.565Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术分享" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E5%88%86%E4%BA%AB/"/>
+    <category term="开源" scheme="https://panan13.github.io/tags/%E5%BC%80%E6%BA%90/"/>
+    <category term="协议" scheme="https://panan13.github.io/tags/%E5%8D%8F%E8%AE%AE/"/>
+    <category term="GPL" scheme="https://panan13.github.io/tags/GPL/"/>
+    <category term="MIT" scheme="https://panan13.github.io/tags/MIT/"/>
+    <category term="Apache" scheme="https://panan13.github.io/tags/Apache/"/>
+    <category term="BSD" scheme="https://panan13.github.io/tags/BSD/"/>
+    <category term="MPL" scheme="https://panan13.github.io/tags/MPL/"/>
+    <id>https://panan13.github.io/2024/08/31/%E5%BC%80%E6%BA%90%E5%8D%8F%E8%AE%AE%E4%BB%8B%E7%BB%8D/</id>
+    <link href="https://panan13.github.io/2024/08/31/%E5%BC%80%E6%BA%90%E5%8D%8F%E8%AE%AE%E4%BB%8B%E7%BB%8D/"/>
+    <published>2024-08-31T02:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="什么是开源协议？"><a href="#什么是开源协议？" class="headerlink" title="什么是开源协议？"></a>什么是开源协议？</h2><p>开源协议（Open Source License）是一套法律条款，规定了软件的使用、复制、修]]>
+    </summary>
+    <title>开源协议介绍</title>
+    <updated>2026-12-31T03:25:16.570Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <id>https://panan13.github.io/2024/08/28/MC%E5%AE%9E%E7%8E%B0%E5%B1%80%E5%9F%9F%E7%BD%91%E8%BF%9E%E6%8E%A5%E5%8E%9F%E7%90%86/</id>
+    <link href="https://panan13.github.io/2024/08/28/MC%E5%AE%9E%E7%8E%B0%E5%B1%80%E5%9F%9F%E7%BD%91%E8%BF%9E%E6%8E%A5%E5%8E%9F%E7%90%86/"/>
+    <published>2024-08-28T10:21:29.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>Minecraft</strong>可以通过局域网加入到别人的游戏主要是由于以下几个技术机制的共同作用：</p>
+<h3 id="1-局域网的共享网络环境"><a href="#1-局域网的共享网络环境" class="headerlink" title="]]>
+    </summary>
+    <title>MC实现局域网连接原理</title>
+    <updated>2026-12-31T03:25:16.517Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <category term="Flutter" scheme="https://panan13.github.io/tags/Flutter/"/>
+    <category term="Android" scheme="https://panan13.github.io/tags/Android/"/>
+    <category term="Dart" scheme="https://panan13.github.io/tags/Dart/"/>
+    <category term="开发指南" scheme="https://panan13.github.io/tags/%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97/"/>
+    <id>https://panan13.github.io/2024/08/28/android%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/</id>
+    <link href="https://panan13.github.io/2024/08/28/android%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/"/>
+    <published>2024-08-27T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<p>在移动应用开发领域，Flutter作为一个跨平台框架，以其高效的开发流程和优美的UI设计能力，受到了广泛的欢迎。本文将详细介绍使用Flutter开发Android应用的步骤、相关语法介绍以及Flutter框架的文件结构和开发时的注意事项。</p>
+<h2 id="使用Flu]]>
+    </summary>
+    <title>使用Flutter开发Android应用的完整指南</title>
+    <updated>2026-12-31T03:25:16.535Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <id>https://panan13.github.io/2024/08/27/%E9%BB%91%E7%8C%B4%E5%AD%90/</id>
+    <link href="https://panan13.github.io/2024/08/27/%E9%BB%91%E7%8C%B4%E5%AD%90/"/>
+    <published>2024-08-27T04:24:36.000Z</published>
+    <summary>
+      <![CDATA[<p><img src="/images/Wallpaper4.jpg" alt="描述" loading='lazy'></p>]]>
+    </summary>
+    <title>黑猴子</title>
+    <updated>2026-12-31T03:25:16.513Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <category term="显卡" scheme="https://panan13.github.io/tags/%E6%98%BE%E5%8D%A1/"/>
+    <category term="NVIDIA" scheme="https://panan13.github.io/tags/NVIDIA/"/>
+    <category term="AMD" scheme="https://panan13.github.io/tags/AMD/"/>
+    <category term="Intel" scheme="https://panan13.github.io/tags/Intel/"/>
+    <id>https://panan13.github.io/2024/08/27/%E6%98%BE%E5%8D%A1%E7%9B%B8%E5%85%B3%E7%9F%A5%E8%AF%86/</id>
+    <link href="https://panan13.github.io/2024/08/27/%E6%98%BE%E5%8D%A1%E7%9B%B8%E5%85%B3%E7%9F%A5%E8%AF%86/"/>
+    <published>2024-08-27T04:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="显卡厂家及其产品线介绍"><a href="#显卡厂家及其产品线介绍" class="headerlink" title="显卡厂家及其产品线介绍"></a>显卡厂家及其产品线介绍</h2><h3 id="1-NVIDIA"><a href="#1-NVIDIA"]]>
+    </summary>
+    <title>显卡厂家及其产品线介绍</title>
+    <updated>2026-12-31T03:25:16.506Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <id>https://panan13.github.io/2024/08/27/linux%E4%B8%8B%E7%9A%84%E6%B8%B8%E6%88%8F%E8%BF%90%E8%A1%8C/</id>
+    <link href="https://panan13.github.io/2024/08/27/linux%E4%B8%8B%E7%9A%84%E6%B8%B8%E6%88%8F%E8%BF%90%E8%A1%8C/"/>
+    <published>2024-08-27T01:02:09.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="在-Linux-上运行-3A-游戏的方法"><a href="#在-Linux-上运行-3A-游戏的方法" class="headerlink" title="在 Linux 上运行 3A 游戏的方法"></a>在 Linux 上运行 3A 游戏的方法</h2><]]>
+    </summary>
+    <title>linux下的游戏运行</title>
+    <updated>2026-12-31T03:25:16.494Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="开发工具" scheme="https://panan13.github.io/categories/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/"/>
+    <category term="Flutter" scheme="https://panan13.github.io/tags/Flutter/"/>
+    <category term="跨平台开发" scheme="https://panan13.github.io/tags/%E8%B7%A8%E5%B9%B3%E5%8F%B0%E5%BC%80%E5%8F%91/"/>
+    <category term="移动开发" scheme="https://panan13.github.io/tags/%E7%A7%BB%E5%8A%A8%E5%BC%80%E5%8F%91/"/>
+    <id>https://panan13.github.io/2024/08/27/flutter%E7%9A%84%E4%BD%BF%E7%94%A8/</id>
+    <link href="https://panan13.github.io/2024/08/27/flutter%E7%9A%84%E4%BD%BF%E7%94%A8/"/>
+    <published>2024-08-26T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="什么是-Flutter？"><a href="#什么是-Flutter？" class="headerlink" title="什么是 Flutter？"></a>什么是 Flutter？</h2><p>Flutter 是由 Google 开发的一款开源 UI 软]]>
+    </summary>
+    <title>Flutter 详细介绍</title>
+    <updated>2026-12-31T03:25:16.484Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术解析" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E8%A7%A3%E6%9E%90/"/>
+    <category term="Kubernetes" scheme="https://panan13.github.io/tags/Kubernetes/"/>
+    <category term="容器编排" scheme="https://panan13.github.io/tags/%E5%AE%B9%E5%99%A8%E7%BC%96%E6%8E%92/"/>
+    <category term="云计算" scheme="https://panan13.github.io/tags/%E4%BA%91%E8%AE%A1%E7%AE%97/"/>
+    <id>https://panan13.github.io/2024/08/27/k8s/</id>
+    <link href="https://panan13.github.io/2024/08/27/k8s/"/>
+    <published>2024-08-26T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="Kubernetes详解"><a href="#Kubernetes详解" class="headerlink" title="Kubernetes详解"></a>Kubernetes详解</h1><h2 id="引言"><a href="#引言" class="]]>
+    </summary>
+    <title>Kubernetes详解</title>
+    <updated>2026-12-31T03:25:16.491Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="目标检测" scheme="https://panan13.github.io/categories/%E7%9B%AE%E6%A0%87%E6%A3%80%E6%B5%8B/"/>
+    <category term="YOLO" scheme="https://panan13.github.io/tags/YOLO/"/>
+    <category term="深度学习" scheme="https://panan13.github.io/tags/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/"/>
+    <category term="计算机视觉" scheme="https://panan13.github.io/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/"/>
+    <id>https://panan13.github.io/2024/08/27/yolov10/</id>
+    <link href="https://panan13.github.io/2024/08/27/yolov10/"/>
+    <published>2024-08-26T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="YOLOv10-简介"><a href="#YOLOv10-简介" class="headerlink" title="YOLOv10 简介"></a>YOLOv10 简介</h2><h3 id="1-发展背景"><a href="#1-发展背景" class="]]>
+    </summary>
+    <title>YOLOv10介绍及使用</title>
+    <updated>2026-12-31T03:25:16.498Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术解析" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E8%A7%A3%E6%9E%90/"/>
+    <category term="逆向工程" scheme="https://panan13.github.io/tags/%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B/"/>
+    <category term="软件分析" scheme="https://panan13.github.io/tags/%E8%BD%AF%E4%BB%B6%E5%88%86%E6%9E%90/"/>
+    <category term="硬件分析" scheme="https://panan13.github.io/tags/%E7%A1%AC%E4%BB%B6%E5%88%86%E6%9E%90/"/>
+    <id>https://panan13.github.io/2024/08/27/%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B/</id>
+    <link href="https://panan13.github.io/2024/08/27/%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B/"/>
+    <published>2024-08-26T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="逆向工程详解"><a href="#逆向工程详解" class="headerlink" title="逆向工程详解"></a>逆向工程详解</h1><h2 id="引言"><a href="#引言" class="headerlink" title="引言"><]]>
+    </summary>
+    <title>逆向工程详解</title>
+    <updated>2026-12-31T03:25:16.511Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <category term="Hexo" scheme="https://panan13.github.io/tags/Hexo/"/>
+    <category term="Python" scheme="https://panan13.github.io/tags/Python/"/>
+    <category term="pip" scheme="https://panan13.github.io/tags/pip/"/>
+    <category term="conda" scheme="https://panan13.github.io/tags/conda/"/>
+    <category term="虚拟环境" scheme="https://panan13.github.io/tags/%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83/"/>
+    <id>https://panan13.github.io/2024/08/26/pip%E4%B8%8Econda%E5%AF%B9%E6%AF%94/</id>
+    <link href="https://panan13.github.io/2024/08/26/pip%E4%B8%8Econda%E5%AF%B9%E6%AF%94/"/>
+    <published>2024-08-26T04:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="pip-和-conda-的区别及在虚拟环境中的选择"><a href="#pip-和-conda-的区别及在虚拟环境中的选择" class="headerlink" title="pip 和 conda 的区别及在虚拟环境中的选择"></a>pip 和 conda]]>
+    </summary>
+    <title>pip 和 conda 的区别及在虚拟环境中的选择</title>
+    <updated>2026-12-31T03:25:16.448Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <category term="Python" scheme="https://panan13.github.io/tags/Python/"/>
+    <category term="Libraries" scheme="https://panan13.github.io/tags/Libraries/"/>
+    <id>https://panan13.github.io/2024/08/26/python%E7%BB%8F%E5%85%B8%E5%BA%93%E4%BD%BF%E7%94%A8/</id>
+    <link href="https://panan13.github.io/2024/08/26/python%E7%BB%8F%E5%85%B8%E5%BA%93%E4%BD%BF%E7%94%A8/"/>
+    <published>2024-08-26T04:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="Python-Libraries-Summary"><a href="#Python-Libraries-Summary" class="headerlink" title="Python Libraries Summary"></a>Python Librari]]>
+    </summary>
+    <title>Python Libraries Summary</title>
+    <updated>2026-12-31T03:25:16.479Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="编程" scheme="https://panan13.github.io/categories/%E7%BC%96%E7%A8%8B/"/>
+    <category term="MATLAB" scheme="https://panan13.github.io/categories/%E7%BC%96%E7%A8%8B/MATLAB/"/>
+    <category term="学习" scheme="https://panan13.github.io/tags/%E5%AD%A6%E4%B9%A0/"/>
+    <category term="MATLAB" scheme="https://panan13.github.io/tags/MATLAB/"/>
+    <category term="编程" scheme="https://panan13.github.io/tags/%E7%BC%96%E7%A8%8B/"/>
+    <id>https://panan13.github.io/2024/08/26/matlab/</id>
+    <link href="https://panan13.github.io/2024/08/26/matlab/"/>
+    <published>2024-08-25T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="MATLAB-基本用法详解"><a href="#MATLAB-基本用法详解" class="headerlink" title="MATLAB 基本用法详解"></a>MATLAB 基本用法详解</h1><h2 id="1-MATLAB-环境介绍"><a hre]]>
+    </summary>
+    <title>MATLAB 基本用法详解</title>
+    <updated>2026-12-31T03:25:16.440Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="编程" scheme="https://panan13.github.io/categories/%E7%BC%96%E7%A8%8B/"/>
+    <category term="Python" scheme="https://panan13.github.io/categories/%E7%BC%96%E7%A8%8B/Python/"/>
+    <category term="学习" scheme="https://panan13.github.io/tags/%E5%AD%A6%E4%B9%A0/"/>
+    <category term="编程" scheme="https://panan13.github.io/tags/%E7%BC%96%E7%A8%8B/"/>
+    <category term="Python" scheme="https://panan13.github.io/tags/Python/"/>
+    <id>https://panan13.github.io/2024/08/26/python%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0/</id>
+    <link href="https://panan13.github.io/2024/08/26/python%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0/"/>
+    <published>2024-08-25T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="Python-语法总览"><a href="#Python-语法总览" class="headerlink" title="Python 语法总览"></a>Python 语法总览</h1><p>Python 是一种功能强大且易于学习的编程语言，涵盖了从基本的语法]]>
+    </summary>
+    <title>Python 语法总览</title>
+    <updated>2026-12-31T03:25:16.462Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>panan13</name>
+    </author>
+    <category term="技术笔记" scheme="https://panan13.github.io/categories/%E6%8A%80%E6%9C%AF%E7%AC%94%E8%AE%B0/"/>
+    <id>https://panan13.github.io/2024/08/25/vscode%E9%85%8D%E7%BD%AEjson/</id>
+    <link href="https://panan13.github.io/2024/08/25/vscode%E9%85%8D%E7%BD%AEjson/"/>
+    <published>2024-08-25T15:01:27.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="1-Visual-Studio-Code-官方文档"><a href="#1-Visual-Studio-Code-官方文档" class="headerlink" title="1. Visual Studio Code 官方文档"></a>1. <strong]]>
+    </summary>
+    <title>vscode配置json</title>
+    <updated>2026-12-31T03:25:16.387Z</updated>
+  </entry>
+</feed>

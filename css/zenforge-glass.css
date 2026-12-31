@@ -1,0 +1,650 @@
+/* ==========================================================================
+   ZenForge Lab — macOS Sequoia Frosted Glassmorphism & Cyber-Silicon Theme
+   Engineered for Butterfly 5.7.3 (Dark & Light Adaptive, Zero Layout Shift)
+   ========================================================================== */
+
+:root {
+  --zf-accent: #0ea5e9;
+  --zf-accent-2: #8b5cf6;
+  --zf-grad: linear-gradient(135deg, #38bdf8 0%, #818cf8 52%, #c084fc 100%);
+  --zf-glass-bg: rgba(255, 255, 255, 0.76);
+  --zf-glass-nav: rgba(248, 250, 252, 0.72);
+  --zf-glass-border: rgba(15, 23, 42, 0.09);
+  --zf-glass-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+  --zf-card-hover-border: rgba(14, 165, 233, 0.45);
+  --zf-card-hover-shadow: 0 16px 40px rgba(14, 165, 233, 0.16);
+  --zf-body-bg: #f1f5f9;
+  --zf-text-muted: #475569;
+  --zf-wave-1: rgba(241, 245, 249, 0.72);
+  --zf-wave-2: rgba(241, 245, 249, 0.48);
+  --zf-wave-3: rgba(241, 245, 249, 0.28);
+  --zf-wave-4: #f1f5f9;
+  --zf-radius: 18px;
+}
+
+[data-theme="dark"] {
+  --zf-accent: #38bdf8;
+  --zf-accent-2: #a855f7;
+  --zf-glass-bg: rgba(15, 23, 42, 0.72);
+  --zf-glass-nav: rgba(10, 15, 30, 0.74);
+  --zf-glass-border: rgba(148, 163, 184, 0.16);
+  --zf-glass-shadow: 0 14px 40px rgba(0, 0, 0, 0.38);
+  --zf-card-hover-border: rgba(56, 189, 248, 0.52);
+  --zf-card-hover-shadow: 0 18px 44px rgba(56, 189, 248, 0.18);
+  --zf-body-bg: #070b14;
+  --zf-text-muted: #94a3b8;
+  --zf-wave-1: rgba(7, 11, 20, 0.74);
+  --zf-wave-2: rgba(7, 11, 20, 0.50);
+  --zf-wave-3: rgba(7, 11, 20, 0.28);
+  --zf-wave-4: #070b14;
+  --global-bg: #070b14;
+  --card-bg: rgba(15, 23, 42, 0.74);
+  --sidebar-bg: rgba(11, 17, 32, 0.92);
+  --font-color: #e2e8f0;
+  --text-highlight-color: #f8fafc;
+}
+
+/* Crisp System CJK + Monospace Typography */
+body {
+  font-family: "Noto Sans CJK SC", "Noto Sans SC", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  background: var(--zf-body-bg) !important;
+  overflow-x: hidden;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+code, pre, kbd, .highlight {
+  font-family: "JetBrains Mono", "DejaVu Sans Mono", "Noto Sans Mono CJK SC", ui-monospace, SFMono-Regular, monospace !important;
+}
+
+/* Interactive Silicon Particle Canvas Layer */
+#zf-particle-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.75;
+}
+
+#body-wrap {
+  position: relative;
+  z-index: 1;
+}
+
+/* Top Neon Reading Progress Bar */
+#zf-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: var(--zf-grad);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.75);
+  z-index: 9999;
+  transition: width 0.1s linear;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   macOS Floating Frosted Glass Navbar
+   ========================================================================== */
+#page-header #nav {
+  background: transparent;
+  transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  padding: 0 28px;
+}
+
+#page-header.nav-fixed #nav,
+#page-header.not-top-img #nav {
+  background: var(--zf-glass-nav) !important;
+  backdrop-filter: blur(22px) saturate(185%) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(185%) !important;
+  border-bottom: 1px solid var(--zf-glass-border) !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18) !important;
+}
+
+@media (min-width: 900px) {
+  #page-header.nav-fixed #nav {
+    top: 10px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: min(1180px, calc(100% - 40px)) !important;
+    border-radius: 999px !important;
+    border: 1px solid var(--zf-glass-border) !important;
+    padding: 0 24px !important;
+  }
+}
+
+#nav .site-name {
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  background: var(--zf-grad);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#nav .menus_item > a.site-page {
+  border-radius: 999px;
+  padding: 6px 13px !important;
+  transition: background 0.22s ease, color 0.22s ease, transform 0.2s ease;
+}
+
+#nav .menus_item > a.site-page:hover {
+  background: rgba(56, 189, 248, 0.14);
+  color: var(--zf-accent) !important;
+}
+
+#nav .menus_item > a.site-page::after {
+  display: none !important;
+}
+
+#nav .menus_item_child {
+  border-radius: 14px !important;
+  background: var(--zf-glass-nav) !important;
+  backdrop-filter: blur(22px) saturate(180%) !important;
+  border: 1px solid var(--zf-glass-border) !important;
+  box-shadow: var(--zf-glass-shadow) !important;
+  padding: 6px !important;
+}
+
+#nav .menus_item_child li a {
+  border-radius: 10px;
+}
+
+/* ==========================================================================
+   Hero Banner + Live Blinking Anime Wallpaper + Animated SVG Wave
+   ========================================================================== */
+#page-header.full_page {
+  position: relative;
+  height: min(86vh, 780px) !important;
+  min-height: 520px;
+  background-position: center 22% !important;
+  background-size: cover !important;
+  transition: background-image 0.08s ease;
+}
+
+#page-header.full_page::before {
+  background: linear-gradient(
+    180deg,
+    rgba(7, 11, 20, 0.42) 0%,
+    rgba(7, 11, 20, 0.28) 45%,
+    rgba(7, 11, 20, 0.72) 100%
+  ) !important;
+}
+
+#site-title {
+  font-size: clamp(2.2rem, 4.6vw, 3.6rem) !important;
+  font-weight: 800 !important;
+  letter-spacing: 1px;
+  text-shadow: 0 6px 30px rgba(0, 0, 0, 0.55) !important;
+  background: linear-gradient(120deg, #ffffff 10%, #bae6fd 55%, #e9d5ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#site-subtitle {
+  margin-top: 10px !important;
+}
+
+#subtitle {
+  display: inline-block;
+  padding: 8px 22px;
+  border-radius: 999px;
+  background: rgba(10, 15, 30, 0.52);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(125, 211, 252, 0.28);
+  color: #e0f2fe !important;
+  font-size: clamp(0.95rem, 1.4vw, 1.18rem) !important;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.32);
+}
+
+.zf-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.05em;
+  background: #38bdf8;
+  vertical-align: -0.15em;
+  margin-left: 4px;
+  animation: zf-blink-caret 0.9s steps(1) infinite;
+}
+
+@keyframes zf-blink-caret {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* Multi-layer Animated SVG Wave at Bottom of Hero */
+.zf-hero-waves {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 82px;
+  z-index: 3;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.zf-hero-waves svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.zf-wave-parallax > use {
+  animation: zf-wave-move 22s cubic-bezier(0.55, 0.5, 0.45, 0.5) infinite;
+}
+.zf-wave-parallax > use:nth-child(1) { animation-delay: -2s; animation-duration: 9s; fill: var(--zf-wave-1); }
+.zf-wave-parallax > use:nth-child(2) { animation-delay: -3s; animation-duration: 13s; fill: var(--zf-wave-2); }
+.zf-wave-parallax > use:nth-child(3) { animation-delay: -4s; animation-duration: 17s; fill: var(--zf-wave-3); }
+.zf-wave-parallax > use:nth-child(4) { animation-delay: -5s; animation-duration: 24s; fill: var(--zf-wave-4); }
+
+@keyframes zf-wave-move {
+  0% { transform: translate3d(-90px, 0, 0); }
+  100% { transform: translate3d(85px, 0, 0); }
+}
+
+/* ==========================================================================
+   Frosted Glass Cards, Micro-Tilt Lift & Stagger Scroll Reveal
+   ========================================================================== */
+#recent-posts > .recent-post-item,
+#aside-content .card-widget,
+.layout > div:first-child:not(.recent-posts) {
+  background: var(--zf-glass-bg) !important;
+  backdrop-filter: blur(18px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(160%) !important;
+  border: 1px solid var(--zf-glass-border) !important;
+  border-radius: var(--zf-radius) !important;
+  box-shadow: var(--zf-glass-shadow) !important;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.32s ease,
+              box-shadow 0.32s ease !important;
+}
+
+#recent-posts > .recent-post-item:hover,
+#aside-content .card-widget:hover {
+  transform: translateY(-4px);
+  border-color: var(--zf-card-hover-border) !important;
+  box-shadow: var(--zf-card-hover-shadow) !important;
+}
+
+#recent-posts > .recent-post-item .post_cover {
+  border-radius: var(--zf-radius) 0 0 var(--zf-radius);
+  overflow: hidden;
+}
+
+#recent-posts > .recent-post-item .post_cover.right {
+  border-radius: 0 var(--zf-radius) var(--zf-radius) 0;
+}
+
+#recent-posts > .recent-post-item .post_cover img {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+#recent-posts > .recent-post-item:hover .post_cover img {
+  transform: scale(1.07) !important;
+}
+
+/* Scroll Reveal Animation (safe progressive lift, never stuck hidden) */
+.zf-reveal {
+  animation: zf-fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes zf-fade-up {
+  from { opacity: 0.92; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Author Card Glow & Follow Button (always upright, gentle zoom glow) */
+#aside-content .card-info .avatar-img {
+  border: 3px solid rgba(56, 189, 248, 0.55);
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.28);
+}
+
+#aside-content .card-info .avatar-img img {
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+#aside-content .card-info .avatar-img:hover img {
+  transform: scale(1.08) !important;
+}
+
+/* Mermaid Diagram Glass Container */
+.mermaid {
+  display: flex;
+  justify-content: center;
+  padding: 18px 14px;
+  margin: 18px 0 24px;
+  border-radius: 16px;
+  background: rgba(15, 23, 42, 0.52);
+  border: 1px solid var(--zf-glass-border);
+  overflow-x: auto;
+}
+
+.zf-ai-summary code {
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(56, 189, 248, 0.16);
+  color: var(--zf-accent);
+  font-size: 0.88em;
+}
+
+#aside-content .card-info #card-info-btn {
+  background: var(--zf-grad) !important;
+  border-radius: 12px !important;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(56, 189, 248, 0.28);
+  transition: transform 0.22s ease, box-shadow 0.22s ease !important;
+}
+
+#aside-content .card-info #card-info-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(168, 85, 247, 0.36);
+}
+
+/* Announcement Live Status Pill */
+.zf-announce-box {
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.zf-status-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  margin-bottom: 10px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.36);
+  color: #34d399;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.zf-status-dot span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 10px #10b981;
+  animation: zf-pulse 2s infinite;
+}
+
+@keyframes zf-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.35); opacity: 0.55; }
+}
+
+.zf-kbd-hint {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: var(--zf-text-muted);
+}
+
+.zf-kbd-hint kbd {
+  padding: 2px 6px;
+  border-radius: 6px;
+  border: 1px solid var(--zf-glass-border);
+  background: rgba(148, 163, 184, 0.14);
+  font-size: 0.76rem;
+}
+
+/* ==========================================================================
+   AnZhiYu-Style Frosted AI Summary Card inside Articles
+   ========================================================================== */
+.zf-ai-summary {
+  margin: 0 0 26px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.11), rgba(168, 85, 247, 0.10));
+  border: 1px solid rgba(56, 189, 248, 0.34);
+  box-shadow: 0 8px 28px rgba(56, 189, 248, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.zf-ai-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 0.94rem;
+  color: var(--zf-accent);
+  margin-bottom: 8px;
+}
+
+.zf-ai-badge {
+  margin-left: auto;
+  font-size: 0.74rem;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--zf-grad);
+  color: #fff;
+  font-weight: 600;
+}
+
+.zf-ai-summary p {
+  margin: 0 !important;
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+/* ==========================================================================
+   Projects Showcase Grid & About Hero
+   ========================================================================== */
+.zf-proj-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 12px;
+}
+
+.zf-proj-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--zf-glass-bg);
+  border: 1px solid var(--zf-glass-border);
+  text-decoration: none !important;
+  color: inherit !important;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.zf-proj-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--zf-card-hover-border);
+  box-shadow: var(--zf-card-hover-shadow);
+}
+
+.zf-proj-cover {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.zf-proj-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  margin: 0 !important;
+  transition: transform 0.45s ease;
+}
+
+.zf-proj-card:hover .zf-proj-cover img {
+  transform: scale(1.06);
+}
+
+.zf-proj-body {
+  padding: 16px 18px 18px;
+}
+
+.zf-proj-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--zf-accent);
+  background: rgba(56, 189, 248, 0.14);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.zf-proj-body h3 {
+  margin: 0 0 8px !important;
+  font-size: 1.12rem;
+}
+
+.zf-proj-body p {
+  margin: 0 !important;
+  font-size: 0.9rem;
+  color: var(--zf-text-muted);
+  line-height: 1.65;
+}
+
+.zf-about-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  padding: 22px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.1), rgba(168, 85, 247, 0.1));
+  border: 1px solid var(--zf-glass-border);
+  margin-bottom: 24px;
+}
+
+.zf-about-avatar {
+  width: 112px !important;
+  height: 112px !important;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--zf-accent);
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.35);
+  margin: 0 !important;
+}
+
+.zf-skill-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.zf-skill-pills span {
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  color: var(--zf-accent);
+}
+
+/* ==========================================================================
+   macOS Frosted Right-Click Context Menu (Heo / AnZhiYu Inspired)
+   ========================================================================== */
+#zf-ctx-menu {
+  position: fixed;
+  min-width: 204px;
+  padding: 8px;
+  border-radius: 14px;
+  background: var(--zf-glass-nav);
+  backdrop-filter: blur(24px) saturate(190%);
+  -webkit-backdrop-filter: blur(24px) saturate(190%);
+  border: 1px solid var(--zf-glass-border);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.35);
+  z-index: 10000;
+  display: none;
+  animation: zf-pop-in 0.14s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes zf-pop-in {
+  from { opacity: 0; transform: scale(0.94); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.zf-ctx-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: 9px;
+  font-size: 0.88rem;
+  cursor: pointer;
+  color: var(--font-color, #e2e8f0);
+  transition: background 0.16s ease, color 0.16s ease;
+  user-select: none;
+}
+
+.zf-ctx-row:hover {
+  background: var(--zf-grad);
+  color: #fff;
+}
+
+.zf-ctx-row i {
+  width: 16px;
+  text-align: center;
+}
+
+.zf-ctx-sep {
+  height: 1px;
+  margin: 5px 8px;
+  background: var(--zf-glass-border);
+}
+
+.zf-ctx-nav-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.zf-ctx-icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--font-color, #e2e8f0);
+  transition: background 0.16s ease, color 0.16s ease;
+}
+
+.zf-ctx-icon-btn:hover {
+  background: rgba(56, 189, 248, 0.22);
+  color: var(--zf-accent);
+}
+
+/* Custom Slim Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--zf-grad);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Footer Frosted Glass Tint */
+#footer {
+  background: linear-gradient(180deg, transparent, rgba(15, 23, 42, 0.55)) !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .zf-wave-parallax > use, .zf-cursor, .zf-status-dot span {
+    animation: none !important;
+  }
+  .zf-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
